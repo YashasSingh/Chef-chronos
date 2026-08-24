@@ -1,9 +1,14 @@
-
+fix salt shaker
 
 
 set up knife
     @have knife sprite follow cursor
     add collusion boxes on knife
+    cut meat into chucks
+mallet?
+pour flour into bowl
+pour ingredients
+fry with qte 
 
 
 cut sections/myster meat atm
@@ -124,3 +129,28 @@ Set up double check for when qte is instanced but hasnt started and the key stil
     8/16
 
     cute cursor
+add performance profiling and fix frame drops
+investigate garbage collection spikes and memory usage
+implement input buffering for gamepad and mouse to reduce missed inputs
+fix "quit" failure across platforms and implement safe shutdown
+add autosave checkpoints every level and on critical actions
+implement settings menu volume sensitivity invert Y controller bindings
+create analytics events qte success fail level completion time per task
+implement tutorial mode with step by step guidance and skip option
+add unit tests for QTE logic and knife collision detection
+add integration test for save load and scene transitions
+optimize sprites atlas compress textures reduce draw calls
+profile and optimize physics and collision layers
+add low memory and low fps fallback graphics settings
+improve audio mixing ducking transitions remove pops
+add tooltips for UI elements keyboard and controller prompts
+implement localization pipeline and externalizable strings
+add accessibility colorblind modes subtitles remappable controls
+add debug console and in game FPS profiler toggle
+implement build scripts for Windows mac export and testing
+set up simple CI run lint run tests export builds
+collect user telemetry opt in and privacy policy
+schedule polish pass VFX SFX UI polish before release
+create asset checklist sprites sounds animations needed per scene
+plan playtests and bug triage sessions weekly
+prioritize tasks into MVP polish stretch goals

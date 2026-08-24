@@ -870,8 +870,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "dir": 1,
 "flags": 2050,
-"target_class": "CanvasLayer",
-"dv": null
+"target_class": "CanvasLayer"
 }])
 
 [obj type="OScriptNodePropertySet" id="OScriptNodePropertySet_5d2l8"]
@@ -897,8 +896,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "flags": 2050,
 "label": "CanvasLayer",
-"target_class": "CanvasLayer",
-"dv": null
+"target_class": "CanvasLayer"
 }, {
 "pin_name": &"visible",
 "type": 1,
@@ -933,8 +931,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "flags": 2050,
 "label": "CanvasLayer",
-"target_class": "CanvasLayer",
-"dv": null
+"target_class": "CanvasLayer"
 }, {
 "pin_name": &"visible",
 "type": 1,
@@ -969,8 +966,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "flags": 2050,
 "label": "CanvasLayer",
-"target_class": "CanvasLayer",
-"dv": null
+"target_class": "CanvasLayer"
 }, {
 "pin_name": &"visible",
 "type": 1,
@@ -1005,8 +1001,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "flags": 2050,
 "label": "CanvasLayer",
-"target_class": "CanvasLayer",
-"dv": null
+"target_class": "CanvasLayer"
 }, {
 "pin_name": &"visible",
 "type": 1,
@@ -1072,8 +1067,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "flags": 2050,
 "label": "Object",
-"target_class": "Object",
-"dv": null
+"target_class": "Object"
 }, {
 "pin_name": &"method",
 "type": 21,
@@ -1118,8 +1112,7 @@ pin_data = Array[Dictionary]([{
 "dir": 1,
 "flags": 2,
 "label": "SceneTree",
-"target_class": "SceneTree",
-"dv": null
+"target_class": "SceneTree"
 }])
 
 [resource]

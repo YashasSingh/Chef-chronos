@@ -1,10 +1,52 @@
 [gd_scene format=3 uid="uid://cwdjqu18dn1y"]
 
 [ext_resource type="Script" uid="uid://dcf6hcj7tfcws" path="res://OrchestratorScripts/ck_breast.torch" id="1_xx6st"]
-[ext_resource type="Texture2D" uid="uid://8bk8q76mxoju" path="res://Sprites/chickenbreasttemp.png" id="2_oqe53"]
+[ext_resource type="Texture2D" uid="uid://uredkb5jg1uu" path="res://Sprites/chickenbreast.png" id="2_xx6st"]
 
-[node name="CKBreast" type="Node2D" unique_id=891771804]
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2rwp6"]
+radius = 269.0
+height = 1156.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2rwp6"]
+size = Vector2(189.99994, 3210.001)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bx003"]
+size = Vector2(180.00003, 2640.0005)
+
+[node name="CKBreast" type="Area2D" unique_id=1815452816]
+scale = Vector2(0.2, 0.2)
 script = ExtResource("1_xx6st")
 
 [node name="Breast" type="Sprite2D" parent="." unique_id=1918054952]
-texture = ExtResource("2_oqe53")
+scale = Vector2(2.135714, 2.1357143)
+texture = ExtResource("2_xx6st")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=920229488]
+visible = false
+position = Vector2(-79, -2)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_2rwp6")
+
+[node name="Area2D" type="Node2D" parent="." unique_id=1286628104]
+scale = Vector2(0.9999998, 0.9999998)
+
+[node name="Area2D" type="Area2D" parent="Area2D" unique_id=1134288275]
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="cut1" type="CollisionShape2D" parent="Area2D/Area2D" unique_id=1516478335]
+position = Vector2(-325.00003, 0)
+scale = Vector2(0.99999964, 0.99999964)
+shape = SubResource("RectangleShape2D_2rwp6")
+disabled = true
+
+[node name="Area2D2" type="Area2D" parent="Area2D" unique_id=332578859]
+scale = Vector2(0.9999998, 0.9999998)
+
+[node name="cut2" type="CollisionShape2D" parent="Area2D/Area2D2" unique_id=265816833]
+position = Vector2(325.00003, 5.0000005)
+shape = SubResource("RectangleShape2D_bx003")
+disabled = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_entered" from="Area2D/Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Area2D/Area2D2" to="." method="_on_area_2d_2_body_entered"]

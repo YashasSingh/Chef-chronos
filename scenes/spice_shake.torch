@@ -1,0 +1,2282 @@
+[orchestration type="OScript" load_steps=94 format=4 uid="uid://cdt773kg4218m"]
+
+[obj type="OScriptFunction" id="OScriptFunction_orolp"]
+guid = "817F0FE1-C64E-45D6-8FE5-35AE718C11B8"
+method = {
+"name": &"_ready",
+"flags": 8
+}
+id = 0
+
+[obj type="OScriptFunction" id="OScriptFunction_bcgj3"]
+guid = "843D05BE-07D1-4544-A88D-871F58DDA1BA"
+method = {
+"name": &"TapSalt",
+"return": {
+"name": &"return_value",
+"type": 1
+},
+"args": [{
+"name": &"NewParam",
+"usage": 131078
+}]
+}
+user_defined = true
+id = 31
+
+[obj type="OScriptFunction" id="OScriptFunction_a0rqm"]
+guid = "7FE098CE-9582-4483-959D-F4F5E8F8CFC9"
+method = {
+"name": &"_input",
+"flags": 8,
+"args": [{
+"name": &"event",
+"type": 24,
+"class_name": &"InputEvent",
+"hint": 17,
+"hint_string": "InputEvent"
+}]
+}
+id = 33
+
+[obj type="OScriptFunction" id="OScriptFunction_d6goj"]
+guid = "BD004D3F-3126-4425-864E-B01D6CA469A1"
+method = {
+"name": &"AudioFirstTest"
+}
+user_defined = true
+id = 37
+
+[obj type="OScriptFunction" id="OScriptFunction_02j3t"]
+guid = "9B6D7EDC-9669-405E-819C-240585385DD0"
+method = {
+"name": &"PerfectTap",
+"args": [{
+"name": &"Tapboolean",
+"type": 1
+}]
+}
+user_defined = true
+id = 76
+
+[obj type="OScriptGraph" id="OScriptGraph_10o0e"]
+graph_name = &"EventGraph"
+flags = 8
+nodes = Array[int]([0, 33, 36, 67, 91])
+functions = Array[int]([0, 33])
+
+[obj type="OScriptGraph" id="OScriptGraph_1v0lq"]
+graph_name = &"TapSalt"
+flags = 22
+nodes = Array[int]([31, 32, 35, 68, 69, 70, 71, 72, 73, 74, 88, 117, 118, 122])
+functions = Array[int]([31])
+
+[obj type="OScriptGraph" id="OScriptGraph_wps53"]
+graph_name = &"AudioFirstTest"
+flags = 22
+nodes = Array[int]([37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 61, 63, 64, 65, 66, 89, 90, 93, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116])
+functions = Array[int]([37])
+
+[obj type="OScriptGraph" id="OScriptGraph_c2etx"]
+graph_name = &"PerfectTap"
+flags = 22
+nodes = Array[int]([76, 77, 78, 79, 80, 81, 82, 84, 119, 123, 124, 125])
+functions = Array[int]([76])
+
+[obj type="OScriptNodeEvent" id="OScriptNodeEvent_10o0e"]
+function_id = "817F0FE1-C64E-45D6-8FE5-35AE718C11B8"
+id = 0
+position = Vector2(-1640, 180)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeFunctionEntry" id="OScriptNodeFunctionEntry_vbpv0"]
+function_id = "843D05BE-07D1-4544-A88D-871F58DDA1BA"
+id = 31
+position = Vector2(-940, 60)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"NewParam",
+"dir": 1,
+"flags": 2,
+"usage": 131078
+}])
+
+[obj type="OScriptNodeFunctionResult" id="OScriptNodeFunctionResult_01bfx"]
+function_id = "843D05BE-07D1-4544-A88D-871F58DDA1BA"
+id = 32
+position = Vector2(2320, 140)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"return_value",
+"type": 1,
+"flags": 2,
+"label": "return_value"
+}, {
+"pin_name": &"return_out",
+"type": 1,
+"dir": 1,
+"flags": 34
+}])
+
+[obj type="OScriptNodeEvent" id="OScriptNodeEvent_05iyb"]
+function_id = "7FE098CE-9582-4483-959D-F4F5E8F8CFC9"
+id = 33
+position = Vector2(-1700, 600)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"event",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"target_class": "InputEvent",
+"hint": 17,
+"hint_string": "InputEvent"
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_pxc2e"]
+function_name = &"is_action_pressed"
+target_class_name = "InputEvent"
+target_type = 24
+flags = 522
+method = {
+"name": &"is_action_pressed",
+"return": {
+"type": 1
+},
+"flags": 5,
+"default_args": [false, false],
+"args": [{
+"name": &"action",
+"type": 21
+}, {
+"name": &"allow_echo",
+"type": 1
+}, {
+"name": &"exact_match",
+"type": 1
+}]
+}
+chain = false
+id = 35
+size = Vector2(743, 262)
+position = Vector2(-500, 140)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "InputEvent",
+"target_class": "InputEvent",
+"hint": 17,
+"hint_string": "InputEvent"
+}, {
+"pin_name": &"action",
+"type": 21,
+"flags": 2,
+"dv": "SaltShake"
+}, {
+"pin_name": &"allow_echo",
+"type": 1,
+"flags": 2,
+"dv": false
+}, {
+"pin_name": &"exact_match",
+"type": 1,
+"flags": 2,
+"dv": false
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"return_value",
+"type": 1,
+"dir": 1,
+"flags": 1026
+}])
+
+[obj type="OScriptNodeCallScriptFunction" id="OScriptNodeCallScriptFunction_ikuq5"]
+guid = "843D05BE-07D1-4544-A88D-871F58DDA1BA"
+function_name = &"TapSalt"
+flags = 8
+await = true
+id = 36
+position = Vector2(-1440, 600)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"NewParam",
+"flags": 2,
+"usage": 131078
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"return_value",
+"type": 1,
+"dir": 1,
+"flags": 1026
+}])
+
+[obj type="OScriptNodeFunctionEntry" id="OScriptNodeFunctionEntry_2nc1m"]
+function_id = "BD004D3F-3126-4425-864E-B01D6CA469A1"
+id = 37
+position = Vector2(-1420, 140)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeFunctionResult" id="OScriptNodeFunctionResult_kxksl"]
+function_id = "BD004D3F-3126-4425-864E-B01D6CA469A1"
+id = 38
+position = Vector2(3320, -340)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}])
+
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_l48dh"]
+node_path = NodePath("AudioStreamPlayer2D")
+target_class_name = "AudioStreamPlayer2D"
+id = 39
+position = Vector2(1360, -560)
+pin_data = Array[Dictionary]([{
+"pin_name": &"AudioStreamPlayer2D",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "AudioStreamPlayer2D"
+}])
+metadata/__base_node_relative = Object(Node2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"clip_children":0,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(1, 1),"skew":0.0,"script":null)
+
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_3pboy"]
+function_name = &"play"
+target_class_name = "AudioStreamPlayer2D"
+target_type = 24
+flags = 520
+method = {
+"name": &"play",
+"default_args": [0.0],
+"args": [{
+"name": &"from_position",
+"type": 3
+}]
+}
+chain = false
+id = 40
+size = Vector2(324, 174)
+position = Vector2(1520, -360)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "AudioStreamPlayer2D",
+"target_class": "AudioStreamPlayer2D"
+}, {
+"pin_name": &"from_position",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_bua5w"]
+function_name = &"play"
+target_class_name = "AudioStreamPlayer2D"
+target_type = 24
+flags = 520
+method = {
+"name": &"play",
+"default_args": [0.0],
+"args": [{
+"name": &"from_position",
+"type": 3
+}]
+}
+chain = false
+id = 41
+size = Vector2(324, 174)
+position = Vector2(1960, -360)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "AudioStreamPlayer2D",
+"target_class": "AudioStreamPlayer2D"
+}, {
+"pin_name": &"from_position",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_dtoyo"]
+function_name = &"play"
+target_class_name = "AudioStreamPlayer2D"
+target_type = 24
+flags = 520
+method = {
+"name": &"play",
+"default_args": [0.0],
+"args": [{
+"name": &"from_position",
+"type": 3
+}]
+}
+chain = false
+id = 42
+size = Vector2(324, 174)
+position = Vector2(1980, 320)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "AudioStreamPlayer2D",
+"target_class": "AudioStreamPlayer2D"
+}, {
+"pin_name": &"from_position",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_53l4y"]
+node_path = NodePath("AudioStreamPlayer2D")
+target_class_name = "AudioStreamPlayer2D"
+id = 43
+position = Vector2(1820, 120)
+pin_data = Array[Dictionary]([{
+"pin_name": &"AudioStreamPlayer2D",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "AudioStreamPlayer2D"
+}])
+metadata/__base_node_relative = Object(Node2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"clip_children":0,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(1, 1),"skew":0.0,"script":null)
+
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_td8yq"]
+function_name = &"play"
+target_class_name = "AudioStreamPlayer2D"
+target_type = 24
+flags = 520
+method = {
+"name": &"play",
+"default_args": [0.0],
+"args": [{
+"name": &"from_position",
+"type": 3
+}]
+}
+chain = false
+id = 44
+size = Vector2(324, 174)
+position = Vector2(1400, 860)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "AudioStreamPlayer2D",
+"target_class": "AudioStreamPlayer2D"
+}, {
+"pin_name": &"from_position",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_s87ia"]
+node_path = NodePath("AudioStreamPlayer2D")
+target_class_name = "AudioStreamPlayer2D"
+id = 45
+position = Vector2(800, 660)
+pin_data = Array[Dictionary]([{
+"pin_name": &"AudioStreamPlayer2D",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "AudioStreamPlayer2D"
+}])
+metadata/__base_node_relative = Object(Node2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"clip_children":0,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(1, 1),"skew":0.0,"script":null)
+
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_gl42e"]
+function_name = &"play"
+target_class_name = "AudioStreamPlayer2D"
+target_type = 24
+flags = 520
+method = {
+"name": &"play",
+"default_args": [0.0],
+"args": [{
+"name": &"from_position",
+"type": 3
+}]
+}
+chain = false
+id = 46
+size = Vector2(324, 174)
+position = Vector2(420, 1420)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "AudioStreamPlayer2D",
+"target_class": "AudioStreamPlayer2D"
+}, {
+"pin_name": &"from_position",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_fl2jn"]
+node_path = NodePath("AudioStreamPlayer2D")
+target_class_name = "AudioStreamPlayer2D"
+id = 47
+position = Vector2(340, 1660)
+pin_data = Array[Dictionary]([{
+"pin_name": &"AudioStreamPlayer2D",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "AudioStreamPlayer2D"
+}])
+metadata/__base_node_relative = Object(Node2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"clip_children":0,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(1, 1),"skew":0.0,"script":null)
+
+
+[obj type="OScriptNodeRandom" id="OScriptNodeRandom_chw7w"]
+possibilities = 4
+id = 48
+position = Vector2(-80, 360)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"Choice_0",
+"dir": 1,
+"flags": 516
+}, {
+"pin_name": &"Choice_1",
+"dir": 1,
+"flags": 516
+}, {
+"pin_name": &"Choice_2",
+"dir": 1,
+"flags": 516
+}, {
+"pin_name": &"Choice_3",
+"dir": 1,
+"flags": 516
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_4fmbj"]
+function_name = &"play"
+target_class_name = "AudioStreamPlayer2D"
+target_type = 24
+flags = 520
+method = {
+"name": &"play",
+"default_args": [0.0],
+"args": [{
+"name": &"from_position",
+"type": 3
+}]
+}
+chain = false
+id = 49
+size = Vector2(324, 174)
+position = Vector2(2460, -360)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "AudioStreamPlayer2D",
+"target_class": "AudioStreamPlayer2D"
+}, {
+"pin_name": &"from_position",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeDelay" id="OScriptNodeDelay_wfcvj"]
+id = 50
+size = Vector2(254, 133)
+position = Vector2(1840, -520)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"duration",
+"type": 3,
+"flags": 2,
+"dv": 1.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeDelay" id="OScriptNodeDelay_wca3p"]
+id = 51
+size = Vector2(254, 133)
+position = Vector2(2260, -520)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"duration",
+"type": 3,
+"flags": 2,
+"dv": 1.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_xv7lv"]
+function_name = &"play"
+target_class_name = "AudioStreamPlayer2D"
+target_type = 24
+flags = 520
+method = {
+"name": &"play",
+"default_args": [0.0],
+"args": [{
+"name": &"from_position",
+"type": 3
+}]
+}
+chain = false
+id = 52
+size = Vector2(324, 174)
+position = Vector2(2780, 320)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "AudioStreamPlayer2D",
+"target_class": "AudioStreamPlayer2D"
+}, {
+"pin_name": &"from_position",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_mxj3w"]
+function_name = &"play"
+target_class_name = "AudioStreamPlayer2D"
+target_type = 24
+flags = 520
+method = {
+"name": &"play",
+"default_args": [0.0],
+"args": [{
+"name": &"from_position",
+"type": 3
+}]
+}
+chain = false
+id = 53
+size = Vector2(324, 174)
+position = Vector2(1760, 860)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "AudioStreamPlayer2D",
+"target_class": "AudioStreamPlayer2D"
+}, {
+"pin_name": &"from_position",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_8gwib"]
+function_name = &"play"
+target_class_name = "AudioStreamPlayer2D"
+target_type = 24
+flags = 520
+method = {
+"name": &"play",
+"default_args": [0.0],
+"args": [{
+"name": &"from_position",
+"type": 3
+}]
+}
+chain = false
+id = 54
+size = Vector2(324, 174)
+position = Vector2(2160, 840)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "AudioStreamPlayer2D",
+"target_class": "AudioStreamPlayer2D"
+}, {
+"pin_name": &"from_position",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_vtw6w"]
+function_name = &"play"
+target_class_name = "AudioStreamPlayer2D"
+target_type = 24
+flags = 520
+method = {
+"name": &"play",
+"default_args": [0.0],
+"args": [{
+"name": &"from_position",
+"type": 3
+}]
+}
+chain = false
+id = 55
+size = Vector2(324, 174)
+position = Vector2(2560, 860)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "AudioStreamPlayer2D",
+"target_class": "AudioStreamPlayer2D"
+}, {
+"pin_name": &"from_position",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeDelay" id="OScriptNodeDelay_nehqe"]
+id = 56
+size = Vector2(254, 133)
+position = Vector2(2420, 240)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"duration",
+"type": 3,
+"flags": 2,
+"dv": 1.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeDelay" id="OScriptNodeDelay_tsbxw"]
+id = 57
+size = Vector2(254, 133)
+position = Vector2(1600, 600)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"duration",
+"type": 3,
+"flags": 2,
+"dv": 1.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeDelay" id="OScriptNodeDelay_shs38"]
+id = 58
+size = Vector2(254, 133)
+position = Vector2(1960, 640)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"duration",
+"type": 3,
+"flags": 2,
+"dv": 1.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeDelay" id="OScriptNodeDelay_qqbef"]
+id = 59
+size = Vector2(254, 133)
+position = Vector2(2400, 660)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"duration",
+"type": 3,
+"flags": 2,
+"dv": 1.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeFunctionResult" id="OScriptNodeFunctionResult_3l0wr"]
+function_id = "BD004D3F-3126-4425-864E-B01D6CA469A1"
+id = 61
+position = Vector2(3700, 380)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}])
+
+[obj type="OScriptNodeFunctionResult" id="OScriptNodeFunctionResult_y7e51"]
+function_id = "BD004D3F-3126-4425-864E-B01D6CA469A1"
+id = 63
+position = Vector2(4140, 1100)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}])
+
+[obj type="OScriptNodeVariableSet" id="OScriptNodeVariableSet_iptfw"]
+variable_name = &"TTaps"
+id = 64
+position = Vector2(180, 760)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"TTaps",
+"type": 2,
+"flags": 2050,
+"dv": 4
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"value",
+"type": 2,
+"dir": 1,
+"flags": 1026,
+"dv": 0
+}])
+
+[obj type="OScriptNodeFunctionResult" id="OScriptNodeFunctionResult_183oo"]
+function_id = "BD004D3F-3126-4425-864E-B01D6CA469A1"
+id = 65
+position = Vector2(1640, 1580)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}])
+
+[obj type="OScriptNodeVariableSet" id="OScriptNodeVariableSet_fljdn"]
+variable_name = &"TTaps"
+id = 66
+position = Vector2(-1180, 1500)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"TTaps",
+"type": 2,
+"flags": 2050,
+"dv": 1
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"value",
+"type": 2,
+"dir": 1,
+"flags": 1026,
+"dv": 0
+}])
+
+[obj type="OScriptNodeCallScriptFunction" id="OScriptNodeCallScriptFunction_rtmxb"]
+guid = "BD004D3F-3126-4425-864E-B01D6CA469A1"
+function_name = &"AudioFirstTest"
+flags = 8
+await = true
+id = 67
+position = Vector2(-1100, 160)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeVariableGet" id="OScriptNodeVariableGet_deklm"]
+variable_name = &"TTaps"
+id = 68
+position = Vector2(560, -60)
+pin_data = Array[Dictionary]([{
+"pin_name": &"value",
+"type": 2,
+"dir": 1,
+"flags": 2050,
+"label": "TTaps"
+}])
+
+[obj type="OScriptNodeVariableSet" id="OScriptNodeVariableSet_6w8ft"]
+variable_name = &"TTaps"
+id = 69
+position = Vector2(980, 160)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"TTaps",
+"type": 2,
+"flags": 2050
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"value",
+"type": 2,
+"dir": 1,
+"flags": 1026
+}])
+
+[obj type="OScriptNodePromotableOperator" id="OScriptNodePromotableOperator_ipvt1"]
+op = 7
+operand_types = PackedInt32Array(2, 2)
+result_type = 2
+id = 70
+size = Vector2(194, 180)
+position = Vector2(780, -40)
+pin_data = Array[Dictionary]([{
+"pin_name": &"A",
+"type": 2,
+"flags": 2,
+"dv": 0
+}, {
+"pin_name": &"B",
+"type": 2,
+"flags": 2,
+"dv": 1
+}, {
+"pin_name": &"result",
+"type": 2,
+"dir": 1,
+"flags": 1026,
+"dv": 0
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_nwgg1"]
+function_name = &"play"
+target_class_name = "AudioStreamPlayer2D"
+target_type = 24
+flags = 520
+method = {
+"name": &"play",
+"default_args": [0.0],
+"args": [{
+"name": &"from_position",
+"type": 3
+}]
+}
+chain = false
+id = 71
+size = Vector2(324, 174)
+position = Vector2(1280, 160)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "AudioStreamPlayer2D",
+"target_class": "AudioStreamPlayer2D"
+}, {
+"pin_name": &"from_position",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_0lcer"]
+node_path = NodePath("AudioStreamPlayer2D")
+target_class_name = "AudioStreamPlayer2D"
+id = 72
+position = Vector2(1420, -300)
+pin_data = Array[Dictionary]([{
+"pin_name": &"AudioStreamPlayer2D",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "AudioStreamPlayer2D"
+}])
+metadata/__base_node_relative = Object(Node2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"clip_children":0,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(1, 1),"skew":0.0,"script":null)
+
+
+[obj type="OScriptNodeBranch" id="OScriptNodeBranch_rjhhh"]
+id = 73
+size = Vector2(301, 129)
+position = Vector2(360, 180)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 516,
+"label": "if [condition]"
+}, {
+"pin_name": &"condition",
+"type": 1,
+"flags": 2,
+"dv": false
+}, {
+"pin_name": &"true",
+"dir": 1,
+"flags": 516
+}, {
+"pin_name": &"false",
+"dir": 1,
+"flags": 516
+}])
+
+[obj type="OScriptNodeDelay" id="OScriptNodeDelay_pgk2v"]
+id = 74
+size = Vector2(254, 133)
+position = Vector2(1620, 80)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"duration",
+"type": 3,
+"flags": 2,
+"dv": 1.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeFunctionEntry" id="OScriptNodeFunctionEntry_uddcw"]
+function_id = "9B6D7EDC-9669-405E-819C-240585385DD0"
+id = 76
+position = Vector2(-180, 0)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"Tapboolean",
+"type": 1,
+"dir": 1,
+"flags": 2
+}])
+
+[obj type="OScriptNodeFunctionResult" id="OScriptNodeFunctionResult_gwma1"]
+function_id = "9B6D7EDC-9669-405E-819C-240585385DD0"
+id = 77
+position = Vector2(1680, -20)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}])
+
+[obj type="OScriptNodeVariableGet" id="OScriptNodeVariableGet_71tqc"]
+variable_name = &"TTaps"
+id = 78
+position = Vector2(-400, 220)
+pin_data = Array[Dictionary]([{
+"pin_name": &"value",
+"type": 2,
+"dir": 1,
+"flags": 2050,
+"label": "TTaps"
+}])
+
+[obj type="OScriptNodePromotableOperator" id="OScriptNodePromotableOperator_1tsaw"]
+operand_types = PackedInt32Array(2, 2)
+result_type = 1
+id = 79
+size = Vector2(194, 133)
+position = Vector2(-180, 260)
+pin_data = Array[Dictionary]([{
+"pin_name": &"A",
+"type": 2,
+"flags": 2,
+"dv": 0
+}, {
+"pin_name": &"B",
+"type": 2,
+"flags": 2,
+"dv": 0
+}, {
+"pin_name": &"result",
+"type": 1,
+"dir": 1,
+"flags": 1026,
+"dv": false
+}])
+
+[obj type="OScriptNodeBranch" id="OScriptNodeBranch_aqnvw"]
+id = 80
+size = Vector2(301, 129)
+position = Vector2(140, -20)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 516,
+"label": "if [condition]"
+}, {
+"pin_name": &"condition",
+"type": 1,
+"flags": 2,
+"dv": false
+}, {
+"pin_name": &"true",
+"dir": 1,
+"flags": 516
+}, {
+"pin_name": &"false",
+"dir": 1,
+"flags": 516
+}])
+
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_p8am8"]
+node_path = NodePath("AudioStreamPlayer2D/AudioStreamPlayer2D")
+target_class_name = "AudioStreamPlayer2D"
+id = 81
+position = Vector2(20, -120)
+pin_data = Array[Dictionary]([{
+"pin_name": &"AudioStreamPlayer2D/AudioStreamPlayer2D",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "AudioStreamPlayer2D"
+}])
+metadata/__base_node_relative = Object(Node2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"clip_children":0,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(1, 1),"skew":0.0,"script":null)
+
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_njn3n"]
+function_name = &"play"
+target_class_name = "AudioStreamPlayer2D"
+target_type = 24
+flags = 520
+method = {
+"name": &"play",
+"default_args": [0.0],
+"args": [{
+"name": &"from_position",
+"type": 3
+}]
+}
+chain = false
+await = true
+id = 82
+size = Vector2(324, 174)
+position = Vector2(560, -60)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "AudioStreamPlayer2D",
+"target_class": "AudioStreamPlayer2D"
+}, {
+"pin_name": &"from_position",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodePrintString" id="OScriptNodePrintString_m56pq"]
+id = 84
+size = Vector2(305, 301)
+position = Vector2(1160, 80)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"Text",
+"type": 4,
+"flags": 2,
+"dv": "cls"
+}, {
+"pin_name": &"PrintToScreen",
+"type": 1,
+"flags": 2,
+"dv": true
+}, {
+"pin_name": &"PrintToLog",
+"type": 1,
+"flags": 2,
+"dv": true
+}, {
+"pin_name": &"TextColor",
+"type": 20,
+"flags": 2,
+"dv": Color(1, 1, 1, 1)
+}, {
+"pin_name": &"Duration",
+"type": 3,
+"flags": 2,
+"dv": 2,
+"gdv": 0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodePrintString" id="OScriptNodePrintString_p8am8"]
+id = 88
+size = Vector2(305, 301)
+position = Vector2(1961.70703125, 124.17304992675781)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"Text",
+"type": 4,
+"flags": 2,
+"dv": "1tap"
+}, {
+"pin_name": &"PrintToScreen",
+"type": 1,
+"flags": 2,
+"dv": true
+}, {
+"pin_name": &"PrintToLog",
+"type": 1,
+"flags": 2,
+"dv": true
+}, {
+"pin_name": &"TextColor",
+"type": 20,
+"flags": 2,
+"dv": Color(1, 1, 1, 1)
+}, {
+"pin_name": &"Duration",
+"type": 3,
+"flags": 2,
+"dv": 2,
+"gdv": 0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeVariableSet" id="OScriptNodeVariableSet_njn3n"]
+variable_name = &"TTaps"
+id = 89
+position = Vector2(-20, 180)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"TTaps",
+"type": 2,
+"flags": 2050,
+"dv": 3
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"value",
+"type": 2,
+"dir": 1,
+"flags": 1026,
+"dv": 0
+}])
+
+[obj type="OScriptNodeVariableSet" id="OScriptNodeVariableSet_s2t6k"]
+variable_name = &"TTaps"
+id = 90
+position = Vector2(540, 360)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"TTaps",
+"type": 2,
+"flags": 2050,
+"dv": 2
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"value",
+"type": 2,
+"dir": 1,
+"flags": 1026,
+"dv": 0
+}])
+
+[obj type="OScriptNodeCallScriptFunction" id="OScriptNodeCallScriptFunction_m56pq"]
+guid = "9B6D7EDC-9669-405E-819C-240585385DD0"
+function_name = &"PerfectTap"
+flags = 8
+id = 91
+position = Vector2(-720, 740)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"Tapboolean",
+"type": 1,
+"flags": 2
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_njn3n"]
+node_path = NodePath("Sprite2D")
+target_class_name = "Sprite2D"
+id = 93
+position = Vector2(-1040, 900)
+pin_data = Array[Dictionary]([{
+"pin_name": &"Sprite2D",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "Sprite2D"
+}])
+metadata/__base_node_relative = Object(Node2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"clip_children":0,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(1, 1),"skew":0.0,"script":null)
+
+
+[obj type="OScriptNodeVariableGet" id="OScriptNodeVariableGet_57wr8"]
+variable_name = &"clear"
+id = 98
+position = Vector2(-1060, 1020)
+pin_data = Array[Dictionary]([{
+"pin_name": &"value",
+"type": 20,
+"dir": 1,
+"flags": 2050,
+"label": "clear"
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_p8am8"]
+function_name = &"create_tween"
+target_class_name = "Node"
+target_type = 24
+flags = 520
+method = {
+"name": &"create_tween",
+"return": {
+"type": 24,
+"class_name": &"Tween",
+"hint": 17,
+"hint_string": "Tween"
+}
+}
+chain = false
+id = 99
+size = Vector2(256, 129)
+position = Vector2(520, -340)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Node",
+"target_class": "Node"
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"return_value",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"label": "Tween",
+"target_class": "Tween",
+"hint": 17,
+"hint_string": "Tween"
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_57wr8"]
+function_name = &"tween_property"
+target_class_name = "Tween"
+target_type = 24
+flags = 520
+method = {
+"name": &"tween_property",
+"return": {
+"type": 24,
+"class_name": &"PropertyTweener",
+"hint": 17,
+"hint_string": "PropertyTweener"
+},
+"args": [{
+"name": &"object",
+"type": 24,
+"class_name": &"Object"
+}, {
+"name": &"property",
+"type": 22
+}, {
+"name": &"final_val",
+"usage": 131078
+}, {
+"name": &"duration",
+"type": 3
+}]
+}
+chain = false
+id = 100
+size = Vector2(512, 307)
+position = Vector2(800, -200)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Tween",
+"target_class": "Tween",
+"hint": 17,
+"hint_string": "Tween"
+}, {
+"pin_name": &"object",
+"type": 24,
+"flags": 2,
+"target_class": "Object"
+}, {
+"pin_name": &"property",
+"type": 22,
+"flags": 2,
+"dv": ":self_modulate"
+}, {
+"pin_name": &"final_val",
+"flags": 2,
+"usage": 131078
+}, {
+"pin_name": &"duration",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"return_value",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"label": "PropertyTweener",
+"target_class": "PropertyTweener",
+"hint": 17,
+"hint_string": "PropertyTweener"
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_y17o4"]
+function_name = &"create_tween"
+target_class_name = "Node"
+target_type = 24
+flags = 520
+method = {
+"name": &"create_tween",
+"return": {
+"type": 24,
+"class_name": &"Tween",
+"hint": 17,
+"hint_string": "Tween"
+}
+}
+chain = false
+id = 101
+size = Vector2(256, 129)
+position = Vector2(900, 260)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Node",
+"target_class": "Node"
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"return_value",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"label": "Tween",
+"target_class": "Tween",
+"hint": 17,
+"hint_string": "Tween"
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_8g8i3"]
+function_name = &"tween_property"
+target_class_name = "Tween"
+target_type = 24
+flags = 520
+method = {
+"name": &"tween_property",
+"return": {
+"type": 24,
+"class_name": &"PropertyTweener",
+"hint": 17,
+"hint_string": "PropertyTweener"
+},
+"args": [{
+"name": &"object",
+"type": 24,
+"class_name": &"Object"
+}, {
+"name": &"property",
+"type": 22
+}, {
+"name": &"final_val",
+"usage": 131078
+}, {
+"name": &"duration",
+"type": 3
+}]
+}
+chain = false
+id = 102
+size = Vector2(512, 307)
+position = Vector2(1240, 260)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Tween",
+"target_class": "Tween",
+"hint": 17,
+"hint_string": "Tween"
+}, {
+"pin_name": &"object",
+"type": 24,
+"flags": 2,
+"target_class": "Object"
+}, {
+"pin_name": &"property",
+"type": 22,
+"flags": 2,
+"dv": ":self_modulate"
+}, {
+"pin_name": &"final_val",
+"flags": 2,
+"usage": 131078
+}, {
+"pin_name": &"duration",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"return_value",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"label": "PropertyTweener",
+"target_class": "PropertyTweener",
+"hint": 17,
+"hint_string": "PropertyTweener"
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_5qvaw"]
+function_name = &"create_tween"
+target_class_name = "Node"
+target_type = 24
+flags = 520
+method = {
+"name": &"create_tween",
+"return": {
+"type": 24,
+"class_name": &"Tween",
+"hint": 17,
+"hint_string": "Tween"
+}
+}
+chain = false
+id = 103
+size = Vector2(256, 129)
+position = Vector2(460, 800)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Node",
+"target_class": "Node"
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"return_value",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"label": "Tween",
+"target_class": "Tween",
+"hint": 17,
+"hint_string": "Tween"
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_viqsj"]
+function_name = &"tween_property"
+target_class_name = "Tween"
+target_type = 24
+flags = 520
+method = {
+"name": &"tween_property",
+"return": {
+"type": 24,
+"class_name": &"PropertyTweener",
+"hint": 17,
+"hint_string": "PropertyTweener"
+},
+"args": [{
+"name": &"object",
+"type": 24,
+"class_name": &"Object"
+}, {
+"name": &"property",
+"type": 22
+}, {
+"name": &"final_val",
+"usage": 131078
+}, {
+"name": &"duration",
+"type": 3
+}]
+}
+chain = false
+id = 104
+size = Vector2(512, 307)
+position = Vector2(760, 860)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Tween",
+"target_class": "Tween",
+"hint": 17,
+"hint_string": "Tween"
+}, {
+"pin_name": &"object",
+"type": 24,
+"flags": 2,
+"target_class": "Object"
+}, {
+"pin_name": &"property",
+"type": 22,
+"flags": 2,
+"dv": ":self_modulate"
+}, {
+"pin_name": &"final_val",
+"flags": 2,
+"usage": 131078
+}, {
+"pin_name": &"duration",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"return_value",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"label": "PropertyTweener",
+"target_class": "PropertyTweener",
+"hint": 17,
+"hint_string": "PropertyTweener"
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_gmpyd"]
+function_name = &"create_tween"
+target_class_name = "Node"
+target_type = 24
+flags = 520
+method = {
+"name": &"create_tween",
+"return": {
+"type": 24,
+"class_name": &"Tween",
+"hint": 17,
+"hint_string": "Tween"
+}
+}
+chain = false
+id = 105
+size = Vector2(256, 129)
+position = Vector2(-720, 1500)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Node",
+"target_class": "Node"
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"return_value",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"label": "Tween",
+"target_class": "Tween",
+"hint": 17,
+"hint_string": "Tween"
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_ff0km"]
+function_name = &"tween_property"
+target_class_name = "Tween"
+target_type = 24
+flags = 520
+method = {
+"name": &"tween_property",
+"return": {
+"type": 24,
+"class_name": &"PropertyTweener",
+"hint": 17,
+"hint_string": "PropertyTweener"
+},
+"args": [{
+"name": &"object",
+"type": 24,
+"class_name": &"Object"
+}, {
+"name": &"property",
+"type": 22
+}, {
+"name": &"final_val",
+"usage": 131078
+}, {
+"name": &"duration",
+"type": 3
+}]
+}
+chain = false
+id = 106
+size = Vector2(512, 307)
+position = Vector2(-440, 1640)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Tween",
+"target_class": "Tween",
+"hint": 17,
+"hint_string": "Tween"
+}, {
+"pin_name": &"object",
+"type": 24,
+"flags": 2,
+"target_class": "Object"
+}, {
+"pin_name": &"property",
+"type": 22,
+"flags": 2,
+"dv": ":self_modulate"
+}, {
+"pin_name": &"final_val",
+"flags": 2,
+"usage": 131078
+}, {
+"pin_name": &"duration",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"return_value",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"label": "PropertyTweener",
+"target_class": "PropertyTweener",
+"hint": 17,
+"hint_string": "PropertyTweener"
+}])
+
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_s2t6k"]
+node_path = NodePath("Sprite2D")
+target_class_name = "Sprite2D"
+id = 107
+position = Vector2(-1200.199462890625, 411.34808349609375)
+pin_data = Array[Dictionary]([{
+"pin_name": &"Sprite2D",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "Sprite2D"
+}])
+metadata/__base_node_relative = Object(Node2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"clip_children":0,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(1, 1),"skew":0.0,"script":null)
+
+
+[obj type="OScriptNodePropertySet" id="OScriptNodePropertySet_m56pq"]
+mode = 1
+target_class = &"CanvasItem"
+property_name = &"visible"
+property = {
+"name": &"visible",
+"type": 1,
+"class_name": &"",
+"hint": 0,
+"hint_string": "",
+"usage": 6
+}
+id = 108
+size = Vector2(226, 170)
+position = Vector2(-826.115234375, 467.2457275390625)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "CanvasItem",
+"target_class": "CanvasItem"
+}, {
+"pin_name": &"visible",
+"type": 1,
+"flags": 2,
+"dv": true
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_m56pq"]
+node_path = NodePath("Sprite2D")
+target_class_name = "Sprite2D"
+id = 109
+position = Vector2(3000, 500)
+pin_data = Array[Dictionary]([{
+"pin_name": &"Sprite2D",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "Sprite2D"
+}])
+metadata/__base_node_relative = Object(Node2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"clip_children":0,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(1, 1),"skew":0.0,"script":null)
+
+
+[obj type="OScriptNodePropertySet" id="OScriptNodePropertySet_57wr8"]
+mode = 1
+target_class = &"CanvasItem"
+property_name = &"visible"
+property = {
+"name": &"visible",
+"type": 1,
+"class_name": &"",
+"hint": 0,
+"hint_string": "",
+"usage": 6
+}
+id = 110
+size = Vector2(226, 170)
+position = Vector2(3380, 560)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "CanvasItem",
+"target_class": "CanvasItem"
+}, {
+"pin_name": &"visible",
+"type": 1,
+"flags": 2,
+"dv": false
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_y17o4"]
+node_path = NodePath("Sprite2D")
+target_class_name = "Sprite2D"
+id = 111
+position = Vector2(2979.800537109375, 991.3480834960938)
+pin_data = Array[Dictionary]([{
+"pin_name": &"Sprite2D",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "Sprite2D"
+}])
+metadata/__base_node_relative = Object(Node2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"clip_children":0,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(1, 1),"skew":0.0,"script":null)
+
+
+[obj type="OScriptNodePropertySet" id="OScriptNodePropertySet_8g8i3"]
+mode = 1
+target_class = &"CanvasItem"
+property_name = &"visible"
+property = {
+"name": &"visible",
+"type": 1,
+"class_name": &"",
+"hint": 0,
+"hint_string": "",
+"usage": 6
+}
+id = 112
+size = Vector2(226, 170)
+position = Vector2(3353.884765625, 1047.2457275390625)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "CanvasItem",
+"target_class": "CanvasItem"
+}, {
+"pin_name": &"visible",
+"type": 1,
+"flags": 2,
+"dv": false
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_5qvaw"]
+node_path = NodePath("Sprite2D")
+target_class_name = "Sprite2D"
+id = 113
+position = Vector2(2640, -160)
+pin_data = Array[Dictionary]([{
+"pin_name": &"Sprite2D",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "Sprite2D"
+}])
+metadata/__base_node_relative = Object(Node2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"clip_children":0,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(1, 1),"skew":0.0,"script":null)
+
+
+[obj type="OScriptNodePropertySet" id="OScriptNodePropertySet_viqsj"]
+mode = 1
+target_class = &"CanvasItem"
+property_name = &"visible"
+property = {
+"name": &"visible",
+"type": 1,
+"class_name": &"",
+"hint": 0,
+"hint_string": "",
+"usage": 6
+}
+id = 114
+size = Vector2(226, 170)
+position = Vector2(2940, -280)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "CanvasItem",
+"target_class": "CanvasItem"
+}, {
+"pin_name": &"visible",
+"type": 1,
+"flags": 2,
+"dv": false
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_gmpyd"]
+node_path = NodePath("Sprite2D")
+target_class_name = "Sprite2D"
+id = 115
+position = Vector2(999.800537109375, 1671.34814453125)
+pin_data = Array[Dictionary]([{
+"pin_name": &"Sprite2D",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "Sprite2D"
+}])
+metadata/__base_node_relative = Object(Node2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"clip_children":0,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(1, 1),"skew":0.0,"script":null)
+
+
+[obj type="OScriptNodePropertySet" id="OScriptNodePropertySet_ff0km"]
+mode = 1
+target_class = &"CanvasItem"
+property_name = &"visible"
+property = {
+"name": &"visible",
+"type": 1,
+"class_name": &"",
+"hint": 0,
+"hint_string": "",
+"usage": 6
+}
+id = 116
+size = Vector2(226, 170)
+position = Vector2(1373.884765625, 1727.2457275390625)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "CanvasItem",
+"target_class": "CanvasItem"
+}, {
+"pin_name": &"visible",
+"type": 1,
+"flags": 2,
+"dv": false
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeSequence" id="OScriptNodeSequence_p8am8"]
+id = 117
+position = Vector2(4476.77587890625, 79.3769760131836)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"then_0",
+"dir": 1,
+"flags": 516
+}, {
+"pin_name": &"then_1",
+"dir": 1,
+"flags": 516
+}])
+
+[obj type="OScriptNodeDelay" id="OScriptNodeDelay_s2t6k"]
+id = 118
+position = Vector2(4476.77587890625, 79.3769760131836)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"duration",
+"type": 3,
+"flags": 2,
+"dv": 1.0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodePromotableOperator" id="OScriptNodePromotableOperator_m56pq"]
+op = 20
+operand_types = PackedInt32Array(1, 1)
+result_type = 1
+id = 119
+size = Vector2(197, 129)
+position = Vector2(74.97090148925781, 163.38426208496094)
+pin_data = Array[Dictionary]([{
+"pin_name": &"A",
+"type": 1,
+"flags": 2,
+"dv": false
+}, {
+"pin_name": &"B",
+"type": 1,
+"flags": 2,
+"dv": false
+}, {
+"pin_name": &"result",
+"type": 1,
+"dir": 1,
+"flags": 1026,
+"dv": false
+}])
+
+[obj type="OScriptNodeFunctionResult" id="OScriptNodeFunctionResult_p8am8"]
+function_id = "843D05BE-07D1-4544-A88D-871F58DDA1BA"
+id = 122
+position = Vector2(680, 300)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"return_value",
+"type": 1,
+"flags": 2,
+"label": "return_value"
+}, {
+"pin_name": &"return_out",
+"type": 1,
+"dir": 1,
+"flags": 34
+}])
+
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_57wr8"]
+node_path = NodePath("perfectSprite")
+target_class_name = "Sprite2D"
+id = 123
+position = Vector2(375.6209716796875, 153.96620178222656)
+pin_data = Array[Dictionary]([{
+"pin_name": &"perfectSprite",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "Sprite2D"
+}])
+
+[obj type="OScriptNodePropertySet" id="OScriptNodePropertySet_y17o4"]
+mode = 1
+target_class = &"CanvasItem"
+property_name = &"visible"
+property = {
+"name": &"visible",
+"type": 1,
+"class_name": &"",
+"hint": 0,
+"hint_string": "",
+"usage": 6
+}
+id = 124
+size = Vector2(226, 170)
+position = Vector2(691.1485595703125, 180.44403076171875)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "CanvasItem",
+"target_class": "CanvasItem"
+}, {
+"pin_name": &"visible",
+"type": 1,
+"flags": 2,
+"dv": true
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_rvm1k"]
+function_name = &"queue_free"
+target_class_name = "Node"
+target_type = 24
+flags = 520
+method = {
+"name": &"queue_free"
+}
+chain = false
+id = 125
+size = Vector2(187, 129)
+position = Vector2(970.771484375, -51.999969482421875)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Node",
+"target_class": "Node"
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptSignal" id="OScriptSignal_57wr8"]
+method = {
+"name": &"finished"
+}
+signal_name = &"finished"
+
+[obj type="OScriptVariable" id="OScriptVariable_407id"]
+name = "TTaps"
+category = "Default"
+exported = true
+info = {
+"name": &"TTaps",
+"type": 2
+}
+default_value = 0
+
+[obj type="OScriptVariable" id="OScriptVariable_y17o4"]
+name = "clear"
+category = "Default"
+constant = true
+info = {
+"name": &"clear",
+"type": 20
+}
+default_value = Color(0.9999995827674866, 0.9844828248023987, 0.9818940758705139, 0.45098039507865906)
+
+[resource]
+base_type = &"Node"
+description = "Base template for Node with default Godot cycle methods."
+variables = Array[OScriptVariable]([SubResource("OScriptVariable_407id"), SubResource("OScriptVariable_y17o4")])
+functions = Array[OScriptFunction]([SubResource("OScriptFunction_orolp"), SubResource("OScriptFunction_bcgj3"), SubResource("OScriptFunction_a0rqm"), SubResource("OScriptFunction_d6goj"), SubResource("OScriptFunction_02j3t")])
+signals = Array[OScriptSignal]([SubResource("OScriptSignal_57wr8")])
+connections = Array[int]([88, 0, 32, 0, 31, 0, 35, 0, 33, 0, 36, 0, 114, 0, 38, 0, 100, 0, 40, 0, 50, 0, 41, 0, 102, 0, 42, 0, 104, 0, 44, 0, 106, 0, 46, 0, 108, 0, 48, 0, 51, 0, 49, 0, 40, 0, 50, 0, 41, 0, 51, 0, 56, 0, 52, 0, 57, 0, 53, 0, 58, 0, 54, 0, 59, 0, 55, 0, 42, 0, 56, 0, 44, 0, 57, 0, 53, 0, 58, 0, 54, 0, 59, 0, 110, 0, 61, 0, 112, 0, 63, 0, 48, 2, 64, 0, 116, 0, 65, 0, 48, 3, 66, 0, 0, 0, 67, 0, 73, 0, 69, 0, 68, 0, 70, 0, 69, 0, 71, 0, 35, 0, 73, 0, 71, 0, 74, 0, 84, 0, 77, 0, 78, 0, 79, 0, 76, 0, 80, 0, 124, 0, 82, 0, 125, 0, 84, 0, 74, 0, 88, 0, 48, 0, 89, 0, 48, 1, 90, 0, 36, 0, 91, 0, 89, 0, 99, 0, 99, 0, 100, 0, 90, 0, 101, 0, 101, 0, 102, 0, 64, 0, 103, 0, 103, 0, 104, 0, 66, 0, 105, 0, 105, 0, 106, 0, 37, 0, 108, 0, 52, 0, 110, 0, 55, 0, 112, 0, 49, 0, 114, 0, 46, 0, 116, 0, 76, 1, 119, 0, 73, 1, 122, 0, 80, 0, 124, 0, 82, 0, 125, 0, 35, 1, 32, 1, 31, 1, 35, 1, 33, 1, 36, 1, 39, 0, 40, 1, 39, 0, 41, 1, 43, 0, 42, 1, 45, 0, 44, 1, 47, 0, 46, 1, 39, 0, 49, 1, 43, 0, 52, 1, 45, 0, 53, 1, 45, 0, 54, 1, 45, 0, 55, 1, 70, 0, 69, 1, 72, 0, 71, 1, 35, 1, 73, 1, 119, 0, 80, 1, 81, 0, 82, 1, 36, 1, 91, 1, 93, 0, 99, 1, 99, 1, 100, 1, 93, 0, 101, 1, 101, 1, 102, 1, 93, 0, 103, 1, 103, 1, 104, 1, 93, 0, 105, 1, 105, 1, 106, 1, 107, 0, 108, 1, 109, 0, 110, 1, 111, 0, 112, 1, 113, 0, 114, 1, 115, 0, 116, 1, 79, 0, 119, 1, 35, 1, 122, 1, 123, 0, 124, 1, 93, 0, 100, 2, 93, 0, 102, 2, 93, 0, 104, 2, 93, 0, 106, 2, 98, 0, 100, 4, 98, 0, 102, 4, 98, 0, 104, 4, 98, 0, 106, 4, 89, 1, 100, 5, 90, 1, 102, 5, 64, 1, 104, 5, 66, 1, 106, 5])
+nodes = Array[OScriptNode]([SubResource("OScriptNodeEvent_10o0e"), SubResource("OScriptNodeFunctionEntry_vbpv0"), SubResource("OScriptNodeFunctionResult_01bfx"), SubResource("OScriptNodeEvent_05iyb"), SubResource("OScriptNodeCallMemberFunction_pxc2e"), SubResource("OScriptNodeCallScriptFunction_ikuq5"), SubResource("OScriptNodeFunctionEntry_2nc1m"), SubResource("OScriptNodeFunctionResult_kxksl"), SubResource("OScriptNodeSceneNode_l48dh"), SubResource("OScriptNodeCallMemberFunction_3pboy"), SubResource("OScriptNodeCallMemberFunction_bua5w"), SubResource("OScriptNodeCallMemberFunction_dtoyo"), SubResource("OScriptNodeSceneNode_53l4y"), SubResource("OScriptNodeCallMemberFunction_td8yq"), SubResource("OScriptNodeSceneNode_s87ia"), SubResource("OScriptNodeCallMemberFunction_gl42e"), SubResource("OScriptNodeSceneNode_fl2jn"), SubResource("OScriptNodeRandom_chw7w"), SubResource("OScriptNodeCallMemberFunction_4fmbj"), SubResource("OScriptNodeDelay_wfcvj"), SubResource("OScriptNodeDelay_wca3p"), SubResource("OScriptNodeCallMemberFunction_xv7lv"), SubResource("OScriptNodeCallMemberFunction_mxj3w"), SubResource("OScriptNodeCallMemberFunction_8gwib"), SubResource("OScriptNodeCallMemberFunction_vtw6w"), SubResource("OScriptNodeDelay_nehqe"), SubResource("OScriptNodeDelay_tsbxw"), SubResource("OScriptNodeDelay_shs38"), SubResource("OScriptNodeDelay_qqbef"), SubResource("OScriptNodeFunctionResult_3l0wr"), SubResource("OScriptNodeFunctionResult_y7e51"), SubResource("OScriptNodeVariableSet_iptfw"), SubResource("OScriptNodeFunctionResult_183oo"), SubResource("OScriptNodeVariableSet_fljdn"), SubResource("OScriptNodeCallScriptFunction_rtmxb"), SubResource("OScriptNodeVariableGet_deklm"), SubResource("OScriptNodeVariableSet_6w8ft"), SubResource("OScriptNodePromotableOperator_ipvt1"), SubResource("OScriptNodeCallMemberFunction_nwgg1"), SubResource("OScriptNodeSceneNode_0lcer"), SubResource("OScriptNodeBranch_rjhhh"), SubResource("OScriptNodeDelay_pgk2v"), SubResource("OScriptNodeFunctionEntry_uddcw"), SubResource("OScriptNodeFunctionResult_gwma1"), SubResource("OScriptNodeVariableGet_71tqc"), SubResource("OScriptNodePromotableOperator_1tsaw"), SubResource("OScriptNodeBranch_aqnvw"), SubResource("OScriptNodeSceneNode_p8am8"), SubResource("OScriptNodeCallMemberFunction_njn3n"), SubResource("OScriptNodePrintString_m56pq"), SubResource("OScriptNodePrintString_p8am8"), SubResource("OScriptNodeVariableSet_njn3n"), SubResource("OScriptNodeVariableSet_s2t6k"), SubResource("OScriptNodeCallScriptFunction_m56pq"), SubResource("OScriptNodeSceneNode_njn3n"), SubResource("OScriptNodeVariableGet_57wr8"), SubResource("OScriptNodeCallMemberFunction_p8am8"), SubResource("OScriptNodeCallMemberFunction_57wr8"), SubResource("OScriptNodeCallMemberFunction_y17o4"), SubResource("OScriptNodeCallMemberFunction_8g8i3"), SubResource("OScriptNodeCallMemberFunction_5qvaw"), SubResource("OScriptNodeCallMemberFunction_viqsj"), SubResource("OScriptNodeCallMemberFunction_gmpyd"), SubResource("OScriptNodeCallMemberFunction_ff0km"), SubResource("OScriptNodeSceneNode_s2t6k"), SubResource("OScriptNodePropertySet_m56pq"), SubResource("OScriptNodeSceneNode_m56pq"), SubResource("OScriptNodePropertySet_57wr8"), SubResource("OScriptNodeSceneNode_y17o4"), SubResource("OScriptNodePropertySet_8g8i3"), SubResource("OScriptNodeSceneNode_5qvaw"), SubResource("OScriptNodePropertySet_viqsj"), SubResource("OScriptNodeSceneNode_gmpyd"), SubResource("OScriptNodePropertySet_ff0km"), SubResource("OScriptNodeSequence_p8am8"), SubResource("OScriptNodeDelay_s2t6k"), SubResource("OScriptNodePromotableOperator_m56pq"), SubResource("OScriptNodeFunctionResult_p8am8"), SubResource("OScriptNodeSceneNode_57wr8"), SubResource("OScriptNodePropertySet_y17o4"), SubResource("OScriptNodeCallMemberFunction_rvm1k")])
+graphs = Array[OScriptGraph]([SubResource("OScriptGraph_10o0e"), SubResource("OScriptGraph_1v0lq"), SubResource("OScriptGraph_wps53"), SubResource("OScriptGraph_c2etx")])

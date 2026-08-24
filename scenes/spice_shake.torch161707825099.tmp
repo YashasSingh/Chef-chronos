@@ -1,0 +1,189 @@
+[orchestration type="OScript" load_steps=95 format=4 uid="uid://cdt773kg4218m"]
+
+[obj type="OScriptFunction" id="OScriptFunction_orolp"]
+guid = "817F0FE1-C64E-45D6-8FE5-35AE718C11B8"
+method = {
+"name": &"_ready",
+"flags": 8
+}
+id = 0
+
+[obj type="OScriptFunction" id="OScriptFunction_bcgj3"]
+guid = "843D05BE-07D1-4544-A88D-871F58DDA1BA"
+method = {
+"name": &"TapSalt",
+"return": {
+"name": &"return_value",
+"type": 1
+},
+"args": [{
+"name": &"NewParam",
+"usage": 131078
+}]
+}
+user_defined = true
+id = 31
+
+[obj type="OScriptFunction" id="OScriptFunction_a0rqm"]
+guid = "7FE098CE-9582-4483-959D-F4F5E8F8CFC9"
+method = {
+"name": &"_input",
+"flags": 8,
+"args": [{
+"name": &"event",
+"type": 24,
+"class_name": &"InputEvent",
+"hint": 17,
+"hint_string": "InputEvent"
+}]
+}
+id = 33
+
+[obj type="OScriptFunction" id="OScriptFunction_d6goj"]
+guid = "BD004D3F-3126-4425-864E-B01D6CA469A1"
+method = {
+"name": &"AudioFirstTest"
+}
+user_defined = true
+id = 37
+
+[obj type="OScriptFunction" id="OScriptFunction_02j3t"]
+guid = "9B6D7EDC-9669-405E-819C-240585385DD0"
+method = {
+"name": &"PerfectTap",
+"args": [{
+"name": &"Tapboolean",
+"type": 1
+}]
+}
+user_defined = true
+id = 76
+
+[obj type="OScriptGraph" id="OScriptGraph_10o0e"]
+graph_name = &"EventGraph"
+flags = 8
+nodes = Array[int]([0, 33, 36, 67, 91, 126])
+functions = Array[int]([0, 33])
+
+[obj type="OScriptGraph" id="OScriptGraph_1v0lq"]
+graph_name = &"TapSalt"
+flags = 22
+nodes = Array[int]([31, 32, 35, 68, 69, 70, 71, 72, 73, 74, 88, 117, 118, 122])
+functions = Array[int]([31])
+
+[obj type="OScriptGraph" id="OScriptGraph_wps53"]
+graph_name = &"AudioFirstTest"
+flags = 22
+nodes = Array[int]([37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 61, 63, 64, 65, 66, 89, 90, 93, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116])
+functions = Array[int]([37])
+
+[obj type="OScriptGraph" id="OScriptGraph_c2etx"]
+graph_name = &"PerfectTap"
+flags = 22
+nodes = Array[int]([76, 77, 78, 79, 80, 81, 82, 84, 119, 123, 124, 125])
+functions = Array[int]([76])
+
+[obj type="OScriptNodeEvent" id="OScriptNodeEvent_10o0e"]
+function_id = "817F0FE1-C64E-45D6-8FE5-35AE718C11B8"
+id = 0
+position = Vector2(-1640, 180)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeFunctionEntry" id="OScriptNodeFunctionEntry_vbpv0"]
+function_id = "843D05BE-07D1-4544-A88D-871F58DDA1BA"
+id = 31
+position = Vector2(-940, 60)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"NewParam",
+"dir": 1,
+"flags": 2,
+"usage": 131078
+}])
+
+[obj type="OScriptNodeFunctionResult" id="OScriptNodeFunctionResult_01bfx"]
+function_id = "843D05BE-07D1-4544-A88D-871F58DDA1BA"
+id = 32
+position = Vector2(2320, 140)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"return_value",
+"type": 1,
+"flags": 2,
+"label": "return_value"
+}, {
+"pin_name": &"return_out",
+"type": 1,
+"dir": 1,
+"flags": 34
+}])
+
+[obj type="OScriptNodeEvent" id="OScriptNodeEvent_05iyb"]
+function_id = "7FE098CE-9582-4483-959D-F4F5E8F8CFC9"
+id = 33
+position = Vector2(-1700, 600)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"event",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"target_class": "InputEvent",
+"dv": null,
+"hint": 17,
+"hint_string": "InputEvent"
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_pxc2e"]
+function_name = &"is_action_pressed"
+target_class_name = "InputEvent"
+target_type = 24
+flags = 522
+method = {
+"name": &"is_action_pressed",
+"return": {
+"type": 1
+},
+"flags": 5,
+"default_args": [false, false],
+"args": [{
+"name": &"action",
+"type": 21
+}, {
+"name": &"allow_echo",
+"type": 1
+}, {
+"name": &"exact_match",
+"type": 1
+}]
+}
+chain = false
+id = 35
+size = Vector2(743, 262)
+position = Vector2(-500, 140)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "InputEvent",
+"target_class": "InputEvent",
+"dv": null,
+"hint": 17,
+"hint_string": "InputEvent"
+}, {
+"pin_n

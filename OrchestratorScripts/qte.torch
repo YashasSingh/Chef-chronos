@@ -425,7 +425,6 @@ pin_data = Array[Dictionary]([{
 "dir": 1,
 "flags": 2,
 "target_class": "InputEvent",
-"dv": null,
 "hint": 17,
 "hint_string": "InputEvent"
 }])
@@ -750,7 +749,6 @@ pin_data = Array[Dictionary]([{
 "flags": 2050,
 "label": "InputEvent",
 "target_class": "InputEvent",
-"dv": null,
 "hint": 17,
 "hint_string": "InputEvent"
 }, {
@@ -1257,7 +1255,6 @@ pin_data = Array[Dictionary]([{
 "flags": 2050,
 "label": "InputEvent",
 "target_class": "InputEvent",
-"dv": null,
 "hint": 17,
 "hint_string": "InputEvent"
 }, {

@@ -42,7 +42,7 @@ pin_data = Array[Dictionary]([{
 comments = "Called when the node enters the scene tree for the first time.
 Replace the function body."
 id = 1
-size = Vector2(443.0000915527344, 230.00003051757813)
+size = Vector2(443.0001220703125, 230.00003051757813)
 position = Vector2(840, 240)
 
 [obj type="OScriptNodeComment" id="OScriptNodeComment_sra6w"]
