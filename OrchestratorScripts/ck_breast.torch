@@ -1,4 +1,4 @@
-[orchestration type="OScript" load_steps=57 format=4 uid="uid://dcf6hcj7tfcws"]
+[orchestration type="OScript" load_steps=73 format=4 uid="uid://dcf6hcj7tfcws"]
 
 [obj type="OScriptFunction" id="OScriptFunction_syuqf"]
 guid = "28030F6B-C2DE-4CD6-9097-EC8078EE71DE"
@@ -31,7 +31,11 @@ id = 59
 [obj type="OScriptFunction" id="OScriptFunction_rwd8u"]
 guid = "CD2613C4-682C-4C89-BF90-25B2AAC00384"
 method = {
-"name": &"Segmentchicken"
+"name": &"Segmentchicken",
+"args": [{
+"name": &"NewParam",
+"type": 1
+}]
 }
 user_defined = true
 id = 65
@@ -63,7 +67,7 @@ id = 82
 [obj type="OScriptGraph" id="OScriptGraph_10o0e"]
 graph_name = &"EventGraph"
 flags = 8
-nodes = Array[int]([50, 51, 52, 53, 55, 56, 57, 58, 73, 78, 79, 80, 82, 83, 84, 85])
+nodes = Array[int]([50, 51, 52, 53, 55, 56, 57, 58, 73, 78, 79, 80, 82, 83, 84, 85, 102])
 functions = Array[int]([53, 73, 82])
 
 [obj type="OScriptGraph" id="OScriptGraph_amocf"]
@@ -81,7 +85,7 @@ functions = Array[int]([59])
 [obj type="OScriptGraph" id="OScriptGraph_hn5xw"]
 graph_name = &"Segmentchicken"
 flags = 22
-nodes = Array[int]([65, 66])
+nodes = Array[int]([65, 66, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101])
 functions = Array[int]([65])
 
 [obj type="OScriptNodeFunctionEntry" id="OScriptNodeFunctionEntry_rhlpq"]
@@ -358,7 +362,7 @@ pin_data = Array[Dictionary]([{
 "flags": 2050,
 "target_class": "Sprite2D"
 }])
-metadata/__base_node_relative = Object(Node2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"clip_children":0,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(1, 1),"skew":0.0,"script":null)
+metadata/__base_node_relative = Object(Area2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(0.20000000298023224, 0.20000000298023224),"skew":0.0,"disable_mode":0,"collision_layer":1,"collision_mask":1,"collision_priority":1.0,"input_pickable":true,"monitoring":true,"monitorable":true,"priority":0,"gravity_space_override":0,"gravity_point":false,"gravity_point_unit_distance":0.0,"gravity_point_center":Vector2(0, 1),"gravity_direction":Vector2(0, 1),"gravity":980.0,"linear_damp_space_override":0,"linear_damp":0.10000000149011612,"angular_damp_space_override":0,"angular_damp":1.0,"audio_bus_override":false,"audio_bus_name":&"Master","script":null)
 
 
 [obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_b620o"]
@@ -633,8 +637,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "dir": 1,
 "flags": 2050,
-"target_class": "CollisionShape2D",
-"dv": null
+"target_class": "CollisionShape2D"
 }])
 
 [obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_qx7my"]
@@ -708,7 +711,7 @@ method = {
 }
 id = 52
 size = Vector2(272, 170)
-position = Vector2(120, -740)
+position = Vector2(420, -760)
 pin_data = Array[Dictionary]([{
 "pin_name": &"ExecIn",
 "flags": 4
@@ -717,8 +720,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "flags": 2050,
 "label": "Area2D (Emitter)",
-"target_class": "Area2D",
-"dv": null
+"target_class": "Area2D"
 }, {
 "pin_name": &"body",
 "type": 24,
@@ -745,8 +747,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "dir": 1,
 "flags": 2,
-"target_class": "Node2D",
-"dv": null
+"target_class": "Node2D"
 }])
 
 [obj type="OScriptNodePromotableOperator" id="OScriptNodePromotableOperator_xx6st"]
@@ -757,13 +758,11 @@ position = Vector2(376.2025146484375, -208.6074981689453)
 pin_data = Array[Dictionary]([{
 "pin_name": &"A",
 "type": 24,
-"flags": 2,
-"dv": null
+"flags": 2
 }, {
 "pin_name": &"B",
 "type": 24,
-"flags": 2,
-"dv": null
+"flags": 2
 }, {
 "pin_name": &"result",
 "type": 1,
@@ -782,8 +781,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "dir": 1,
 "flags": 2050,
-"target_class": "CharacterBody2D",
-"dv": null
+"target_class": "CharacterBody2D"
 }])
 metadata/__base_node_relative = Object(Area2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(0.20000000298023224, 0.20000000298023224),"skew":0.0,"disable_mode":0,"collision_layer":1,"collision_mask":1,"collision_priority":1.0,"input_pickable":true,"monitoring":true,"monitorable":true,"priority":0,"gravity_space_override":0,"gravity_point":false,"gravity_point_unit_distance":0.0,"gravity_point_center":Vector2(0, 1),"gravity_direction":Vector2(0, 1),"gravity":980.0,"linear_damp_space_override":0,"linear_damp":0.10000000149011612,"angular_damp_space_override":0,"angular_damp":1.0,"audio_bus_override":false,"audio_bus_name":&"Master","script":null)
 
@@ -920,16 +918,22 @@ pin_data = Array[Dictionary]([{
 [obj type="OScriptNodeFunctionEntry" id="OScriptNodeFunctionEntry_btmy7"]
 function_id = "CD2613C4-682C-4C89-BF90-25B2AAC00384"
 id = 65
+position = Vector2(960, 120)
 pin_data = Array[Dictionary]([{
 "pin_name": &"ExecOut",
 "dir": 1,
 "flags": 4
+}, {
+"pin_name": &"NewParam",
+"type": 1,
+"dir": 1,
+"flags": 2
 }])
 
 [obj type="OScriptNodeFunctionResult" id="OScriptNodeFunctionResult_q1cg7"]
 function_id = "CD2613C4-682C-4C89-BF90-25B2AAC00384"
 id = 66
-position = Vector2(300, 0)
+position = Vector2(1200, -20)
 pin_data = Array[Dictionary]([{
 "pin_name": &"ExecIn",
 "flags": 4
@@ -945,8 +949,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "dir": 1,
 "flags": 2050,
-"target_class": "CollisionShape2D",
-"dv": null
+"target_class": "CollisionShape2D"
 }])
 metadata/__base_node_relative = Object(Area2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(0.20000000298023224, 0.20000000298023224),"skew":0.0,"disable_mode":0,"collision_layer":1,"collision_mask":1,"collision_priority":1.0,"input_pickable":true,"monitoring":true,"monitorable":true,"priority":0,"gravity_space_override":0,"gravity_point":false,"gravity_point_unit_distance":0.0,"gravity_point_center":Vector2(0, 1),"gravity_direction":Vector2(0, 1),"gravity":980.0,"linear_damp_space_override":0,"linear_damp":0.10000000149011612,"angular_damp_space_override":0,"angular_damp":1.0,"audio_bus_override":false,"audio_bus_name":&"Master","script":null)
 
@@ -961,8 +964,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "dir": 1,
 "flags": 2050,
-"target_class": "CollisionShape2D",
-"dv": null
+"target_class": "CollisionShape2D"
 }])
 metadata/__base_node_relative = Object(Area2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(0.20000000298023224, 0.20000000298023224),"skew":0.0,"disable_mode":0,"collision_layer":1,"collision_mask":1,"collision_priority":1.0,"input_pickable":true,"monitoring":true,"monitorable":true,"priority":0,"gravity_space_override":0,"gravity_point":false,"gravity_point_unit_distance":0.0,"gravity_point_center":Vector2(0, 1),"gravity_direction":Vector2(0, 1),"gravity":980.0,"linear_damp_space_override":0,"linear_damp":0.10000000149011612,"angular_damp_space_override":0,"angular_damp":1.0,"audio_bus_override":false,"audio_bus_name":&"Master","script":null)
 
@@ -991,8 +993,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "flags": 2050,
 "label": "CollisionShape2D",
-"target_class": "CollisionShape2D",
-"dv": null
+"target_class": "CollisionShape2D"
 }, {
 "pin_name": &"disabled",
 "type": 1,
@@ -1027,8 +1028,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "flags": 2050,
 "label": "CollisionShape2D",
-"target_class": "CollisionShape2D",
-"dv": null
+"target_class": "CollisionShape2D"
 }, {
 "pin_name": &"disabled",
 "type": 1,
@@ -1053,8 +1053,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "dir": 1,
 "flags": 2,
-"target_class": "Node2D",
-"dv": null
+"target_class": "Node2D"
 }])
 
 [obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_gs8yv"]
@@ -1067,8 +1066,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "dir": 1,
 "flags": 2050,
-"target_class": "CharacterBody2D",
-"dv": null
+"target_class": "CharacterBody2D"
 }])
 metadata/__base_node_relative = Object(Area2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(0.20000000298023224, 0.20000000298023224),"skew":0.0,"disable_mode":0,"collision_layer":1,"collision_mask":1,"collision_priority":1.0,"input_pickable":true,"monitoring":true,"monitorable":true,"priority":0,"gravity_space_override":0,"gravity_point":false,"gravity_point_unit_distance":0.0,"gravity_point_center":Vector2(0, 1),"gravity_direction":Vector2(0, 1),"gravity":980.0,"linear_damp_space_override":0,"linear_damp":0.10000000149011612,"angular_damp_space_override":0,"angular_damp":1.0,"audio_bus_override":false,"audio_bus_name":&"Master","script":null)
 
@@ -1081,13 +1079,11 @@ position = Vector2(976.2025146484375, 91.39250183105469)
 pin_data = Array[Dictionary]([{
 "pin_name": &"A",
 "type": 24,
-"flags": 2,
-"dv": null
+"flags": 2
 }, {
 "pin_name": &"B",
 "type": 24,
-"flags": 2,
-"dv": null
+"flags": 2
 }, {
 "pin_name": &"result",
 "type": 1,
@@ -1132,8 +1128,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "dir": 1,
 "flags": 2,
-"target_class": "Node2D",
-"dv": null
+"target_class": "Node2D"
 }])
 
 [obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_hn5xw"]
@@ -1146,8 +1141,7 @@ pin_data = Array[Dictionary]([{
 "type": 24,
 "dir": 1,
 "flags": 2050,
-"target_class": "CharacterBody2D",
-"dv": null
+"target_class": "CharacterBody2D"
 }])
 metadata/__base_node_relative = Object(Area2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(0.20000000298023224, 0.20000000298023224),"skew":0.0,"disable_mode":0,"collision_layer":1,"collision_mask":1,"collision_priority":1.0,"input_pickable":true,"monitoring":true,"monitorable":true,"priority":0,"gravity_space_override":0,"gravity_point":false,"gravity_point_unit_distance":0.0,"gravity_point_center":Vector2(0, 1),"gravity_direction":Vector2(0, 1),"gravity":980.0,"linear_damp_space_override":0,"linear_damp":0.10000000149011612,"angular_damp_space_override":0,"angular_damp":1.0,"audio_bus_override":false,"audio_bus_name":&"Master","script":null)
 
@@ -1160,13 +1154,11 @@ position = Vector2(-220, 580)
 pin_data = Array[Dictionary]([{
 "pin_name": &"A",
 "type": 24,
-"flags": 2,
-"dv": null
+"flags": 2
 }, {
 "pin_name": &"B",
 "type": 24,
-"flags": 2,
-"dv": null
+"flags": 2
 }, {
 "pin_name": &"result",
 "type": 1,
@@ -1198,6 +1190,430 @@ pin_data = Array[Dictionary]([{
 "flags": 516
 }])
 
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_a0rqm"]
+node_path = NodePath("Breast")
+target_class_name = "Sprite2D"
+id = 87
+position = Vector2(40, 180)
+pin_data = Array[Dictionary]([{
+"pin_name": &"Breast",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "Sprite2D"
+}])
+metadata/__base_node_relative = Object(Area2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(0.20000000298023224, 0.20000000298023224),"skew":0.0,"disable_mode":0,"collision_layer":1,"collision_mask":1,"collision_priority":1.0,"input_pickable":true,"monitoring":true,"monitorable":true,"priority":0,"gravity_space_override":0,"gravity_point":false,"gravity_point_unit_distance":0.0,"gravity_point_center":Vector2(0, 1),"gravity_direction":Vector2(0, 1),"gravity":980.0,"linear_damp_space_override":0,"linear_damp":0.10000000149011612,"angular_damp_space_override":0,"angular_damp":1.0,"audio_bus_override":false,"audio_bus_name":&"Master","script":null)
+
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_d6goj"]
+function_name = &"get_texture"
+target_class_name = "Sprite2D"
+target_type = 24
+flags = 522
+method = {
+"name": &"get_texture",
+"return": {
+"type": 24,
+"class_name": &"Texture2D",
+"hint": 17,
+"hint_string": "Texture2D"
+},
+"flags": 5
+}
+chain = false
+id = 88
+size = Vector2(329, 88)
+position = Vector2(338.17535400390625, 208.7916259765625)
+pin_data = Array[Dictionary]([{
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Sprite2D",
+"target_class": "Sprite2D"
+}, {
+"pin_name": &"return_value",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"label": "Texture2D",
+"target_class": "Texture2D",
+"hint": 17,
+"hint_string": "Texture2D"
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_02j3t"]
+function_name = &"get_scale"
+target_class_name = "Node2D"
+target_type = 24
+flags = 522
+method = {
+"name": &"get_scale",
+"return": {
+"type": 5
+},
+"flags": 5
+}
+chain = false
+id = 89
+size = Vector2(218, 88)
+position = Vector2(240, 500)
+pin_data = Array[Dictionary]([{
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Node2D",
+"target_class": "Node2D"
+}, {
+"pin_name": &"return_value",
+"type": 5,
+"dir": 1,
+"flags": 1026
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_1v0lq"]
+function_name = &"get_texture"
+target_class_name = "Sprite2D"
+target_type = 24
+flags = 522
+method = {
+"name": &"get_texture",
+"return": {
+"type": 24,
+"class_name": &"Texture2D",
+"hint": 17,
+"hint_string": "Texture2D"
+},
+"flags": 5
+}
+chain = false
+id = 90
+size = Vector2(329, 88)
+position = Vector2(-80, 700)
+pin_data = Array[Dictionary]([{
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Sprite2D",
+"target_class": "Sprite2D"
+}, {
+"pin_name": &"return_value",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"label": "Texture2D",
+"target_class": "Texture2D",
+"hint": 17,
+"hint_string": "Texture2D"
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_wps53"]
+function_name = &"get_size"
+target_class_name = "Texture2D"
+target_type = 24
+flags = 522
+method = {
+"name": &"get_size",
+"return": {
+"type": 5
+},
+"flags": 5
+}
+chain = false
+id = 91
+size = Vector2(239, 88)
+position = Vector2(280, 720)
+pin_data = Array[Dictionary]([{
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Texture2D",
+"target_class": "Texture2D",
+"hint": 17,
+"hint_string": "Texture2D"
+}, {
+"pin_name": &"return_value",
+"type": 5,
+"dir": 1,
+"flags": 1026
+}])
+
+[obj type="OScriptNodePromotableOperator" id="OScriptNodePromotableOperator_c2etx"]
+op = 8
+operand_types = PackedInt32Array(5, 5)
+result_type = 5
+id = 92
+size = Vector2(305, 226)
+position = Vector2(560, 600)
+pin_data = Array[Dictionary]([{
+"pin_name": &"A",
+"type": 5,
+"flags": 2,
+"dv": Vector2(0, 0)
+}, {
+"pin_name": &"B",
+"type": 5,
+"flags": 2,
+"dv": Vector2(0, 0)
+}, {
+"pin_name": &"result",
+"type": 5,
+"dir": 1,
+"flags": 1026,
+"dv": Vector2(0, 0)
+}])
+
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_vbpv0"]
+node_path = NodePath("Breast")
+target_class_name = "Sprite2D"
+id = 93
+position = Vector2(-440, 480)
+pin_data = Array[Dictionary]([{
+"pin_name": &"Breast",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "Sprite2D"
+}])
+metadata/__base_node_relative = Object(Area2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(0.20000000298023224, 0.20000000298023224),"skew":0.0,"disable_mode":0,"collision_layer":1,"collision_mask":1,"collision_priority":1.0,"input_pickable":true,"monitoring":true,"monitorable":true,"priority":0,"gravity_space_override":0,"gravity_point":false,"gravity_point_unit_distance":0.0,"gravity_point_center":Vector2(0, 1),"gravity_direction":Vector2(0, 1),"gravity":980.0,"linear_damp_space_override":0,"linear_damp":0.10000000149011612,"angular_damp_space_override":0,"angular_damp":1.0,"audio_bus_override":false,"audio_bus_name":&"Master","script":null)
+
+
+[obj type="OScriptNodeDecompose" id="OScriptNodeDecompose_01bfx"]
+id = 94
+size = Vector2(215, 129)
+position = Vector2(995.0534057617188, 684.9065551757813)
+pin_data = Array[Dictionary]([{
+"pin_name": &"value",
+"type": 5,
+"flags": 10,
+"dv": Vector2(0, 0)
+}, {
+"pin_name": &"x",
+"type": 3,
+"dir": 1,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"y",
+"type": 3,
+"dir": 1,
+"flags": 2
+}])
+
+[obj type="OScriptNodePromotableOperator" id="OScriptNodePromotableOperator_05iyb"]
+op = 9
+operand_types = PackedInt32Array(3, 3)
+result_type = 3
+id = 95
+size = Vector2(213, 180)
+position = Vector2(1349.3497314453125, 742.5572509765625)
+pin_data = Array[Dictionary]([{
+"pin_name": &"A",
+"type": 3,
+"flags": 2,
+"dv": 0.0
+}, {
+"pin_name": &"B",
+"type": 3,
+"flags": 2,
+"dv": 3.0
+}, {
+"pin_name": &"result",
+"type": 3,
+"dir": 1,
+"flags": 1026,
+"dv": 0.0
+}])
+
+[obj type="OScriptNodeBranch" id="OScriptNodeBranch_pxc2e"]
+id = 96
+size = Vector2(301, 129)
+position = Vector2(1380, 220)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 516,
+"label": "if [condition]"
+}, {
+"pin_name": &"condition",
+"type": 1,
+"flags": 2,
+"dv": false
+}, {
+"pin_name": &"true",
+"dir": 1,
+"flags": 516
+}, {
+"pin_name": &"false",
+"dir": 1,
+"flags": 516
+}])
+
+[obj type="OScriptNodeNew" id="OScriptNodeNew_ikuq5"]
+class_name = "Object"
+id = 97
+position = Vector2(1420, 520)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}, {
+"pin_name": &"instance",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"target_class": "Object"
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_2nc1m"]
+function_name = &"set_region_rect"
+target_class_name = "Sprite2D"
+target_type = 24
+flags = 520
+method = {
+"name": &"set_region_rect",
+"args": [{
+"name": &"rect",
+"type": 7
+}]
+}
+chain = false
+id = 98
+size = Vector2(545, 220)
+position = Vector2(1780, 580)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Sprite2D",
+"target_class": "Sprite2D"
+}, {
+"pin_name": &"rect",
+"type": 7,
+"flags": 2
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_kxksl"]
+function_name = &"get_region_rect"
+target_class_name = "Sprite2D"
+target_type = 24
+flags = 522
+method = {
+"name": &"get_region_rect",
+"return": {
+"type": 7
+},
+"flags": 5
+}
+chain = false
+id = 99
+size = Vector2(233, 88)
+position = Vector2(760.80859375, 405.8725891113281)
+pin_data = Array[Dictionary]([{
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Sprite2D",
+"target_class": "Sprite2D"
+}, {
+"pin_name": &"return_value",
+"type": 7,
+"dir": 1,
+"flags": 1026
+}])
+
+[obj type="OScriptNodeDecompose" id="OScriptNodeDecompose_l48dh"]
+id = 100
+size = Vector2(270, 170)
+position = Vector2(1030.277587890625, 506.16741943359375)
+pin_data = Array[Dictionary]([{
+"pin_name": &"value",
+"type": 7,
+"flags": 10,
+"dv": Rect2(0, 0, 0, 0)
+}, {
+"pin_name": &"position",
+"type": 5,
+"dir": 1,
+"flags": 2
+}, {
+"pin_name": &"size",
+"type": 5,
+"dir": 1,
+"flags": 2
+}, {
+"pin_name": &"end",
+"type": 5,
+"dir": 1,
+"flags": 2
+}])
+
+[obj type="OScriptNodePrintString" id="OScriptNodePrintString_m7x51"]
+id = 101
+size = Vector2(305, 301)
+position = Vector2(1460, 100)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"Text",
+"type": 4,
+"flags": 2,
+"dv": ""
+}, {
+"pin_name": &"PrintToScreen",
+"type": 1,
+"flags": 2,
+"dv": true
+}, {
+"pin_name": &"PrintToLog",
+"type": 1,
+"flags": 2,
+"dv": true
+}, {
+"pin_name": &"TextColor",
+"type": 20,
+"flags": 2,
+"dv": Color(1, 1, 1, 1)
+}, {
+"pin_name": &"Duration",
+"type": 3,
+"flags": 2,
+"dv": 2,
+"gdv": 0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeCallScriptFunction" id="OScriptNodeCallScriptFunction_xx6st"]
+guid = "CD2613C4-682C-4C89-BF90-25B2AAC00384"
+function_name = &"Segmentchicken"
+flags = 8
+id = 102
+position = Vector2(1267.106201171875, -470.6090393066406)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"NewParam",
+"type": 1,
+"flags": 2
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
 [obj type="OScriptVariable" id="OScriptVariable_02j3t"]
 name = "OnceOnly"
 category = "Default"
@@ -1212,6 +1628,6 @@ base_type = &"Node"
 description = "Base template for Node with default Godot cycle methods."
 variables = Array[OScriptVariable]([SubResource("OScriptVariable_02j3t")])
 functions = Array[OScriptFunction]([SubResource("OScriptFunction_syuqf"), SubResource("OScriptFunction_2rwp6"), SubResource("OScriptFunction_l85yl"), SubResource("OScriptFunction_rwd8u"), SubResource("OScriptFunction_hv0ah"), SubResource("OScriptFunction_w0r88")])
-connections = Array[int]([72, 0, 20, 0, 44, 0, 35, 0, 44, 0, 36, 0, 36, 0, 37, 0, 35, 0, 38, 0, 38, 0, 39, 0, 42, 0, 40, 0, 44, 0, 41, 0, 41, 0, 42, 0, 39, 1, 43, 0, 63, 1, 45, 0, 49, 0, 46, 0, 45, 0, 47, 0, 47, 0, 48, 0, 48, 0, 49, 0, 53, 1, 55, 0, 53, 0, 57, 0, 57, 0, 58, 0, 59, 0, 60, 0, 46, 0, 62, 0, 19, 0, 63, 0, 65, 0, 66, 0, 62, 0, 71, 0, 71, 0, 72, 0, 73, 1, 79, 0, 73, 0, 80, 0, 82, 1, 84, 0, 82, 0, 85, 0, 37, 0, 38, 1, 43, 0, 40, 1, 42, 1, 43, 1, 44, 0, 45, 1, 44, 0, 46, 1, 44, 0, 48, 1, 48, 1, 49, 1, 50, 0, 51, 1, 50, 0, 52, 1, 56, 0, 55, 1, 55, 0, 57, 1, 64, 0, 63, 1, 69, 0, 71, 1, 70, 0, 72, 1, 78, 0, 79, 1, 79, 0, 80, 1, 83, 0, 84, 1, 84, 0, 85, 1, 45, 1, 47, 2, 44, 0, 49, 2, 40, 0, 49, 4])
-nodes = Array[OScriptNode]([SubResource("OScriptNodeFunctionEntry_rhlpq"), SubResource("OScriptNodeFunctionResult_mwwuh"), SubResource("OScriptNodeCallMemberFunction_eptq3"), SubResource("OScriptNodeCallMemberFunction_7dv1d"), SubResource("OScriptNodeCallMemberFunction_er1xc"), SubResource("OScriptNodePromotableOperator_r7ruc"), SubResource("OScriptNodeDecompose_ma5gl"), SubResource("OScriptNodeComposeFrom_yv4iy"), SubResource("OScriptNodeCallMemberFunction_fbmig"), SubResource("OScriptNodeDecompose_tatgu"), SubResource("OScriptNodePromotableOperator_fonmn"), SubResource("OScriptNodeSceneNode_amoxx"), SubResource("OScriptNodeCallMemberFunction_b620o"), SubResource("OScriptNodeCallMemberFunction_eed1o"), SubResource("OScriptNodeCallMemberFunction_2ufx8"), SubResource("OScriptNodeCallMemberFunction_n0aid"), SubResource("OScriptNodeCallMemberFunction_mi881"), SubResource("OScriptNodeSceneNode_xx6st"), SubResource("OScriptNodeCallMemberFunction_qx7my"), SubResource("OScriptNodeEmitMemberSignal_bx003"), SubResource("OScriptNodeEvent_3onnl"), SubResource("OScriptNodePromotableOperator_xx6st"), SubResource("OScriptNodeSceneNode_oqe53"), SubResource("OScriptNodeBranch_hn5xw"), SubResource("OScriptNodeCallScriptFunction_btmy7"), SubResource("OScriptNodeFunctionEntry_q1cg7"), SubResource("OScriptNodeFunctionResult_hv0ah"), SubResource("OScriptNodeSceneNode_14lwa"), SubResource("OScriptNodeVariableSet_bcgj3"), SubResource("OScriptNodeBranch_a0rqm"), SubResource("OScriptNodeVariableGet_d6goj"), SubResource("OScriptNodeFunctionEntry_btmy7"), SubResource("OScriptNodeFunctionResult_q1cg7"), SubResource("OScriptNodeSceneNode_l85yl"), SubResource("OScriptNodeSceneNode_rwd8u"), SubResource("OScriptNodeCallMemberFunction_hn5xw"), SubResource("OScriptNodeCallMemberFunction_btmy7"), SubResource("OScriptNodeEvent_14lwa"), SubResource("OScriptNodeSceneNode_gs8yv"), SubResource("OScriptNodePromotableOperator_8fo4y"), SubResource("OScriptNodeBranch_s4xyp"), SubResource("OScriptNodeEvent_mhgj4"), SubResource("OScriptNodeSceneNode_hn5xw"), SubResource("OScriptNodePromotableOperator_btmy7"), SubResource("OScriptNodeBranch_q1cg7")])
+connections = Array[int]([72, 0, 20, 0, 44, 0, 35, 0, 44, 0, 36, 0, 36, 0, 37, 0, 35, 0, 38, 0, 38, 0, 39, 0, 42, 0, 40, 0, 44, 0, 41, 0, 41, 0, 42, 0, 39, 1, 43, 0, 63, 1, 45, 0, 49, 0, 46, 0, 45, 0, 47, 0, 47, 0, 48, 0, 48, 0, 49, 0, 53, 1, 55, 0, 53, 0, 57, 0, 57, 0, 58, 0, 59, 0, 60, 0, 46, 0, 62, 0, 19, 0, 63, 0, 62, 0, 71, 0, 71, 0, 72, 0, 73, 1, 79, 0, 73, 0, 80, 0, 82, 1, 84, 0, 82, 0, 85, 0, 87, 0, 88, 0, 93, 0, 89, 0, 93, 0, 90, 0, 90, 0, 91, 0, 89, 0, 92, 0, 92, 0, 94, 0, 94, 0, 95, 0, 93, 0, 99, 0, 99, 0, 100, 0, 65, 0, 101, 0, 58, 0, 102, 0, 37, 0, 38, 1, 43, 0, 40, 1, 42, 1, 43, 1, 44, 0, 45, 1, 44, 0, 46, 1, 44, 0, 48, 1, 48, 1, 49, 1, 50, 0, 51, 1, 50, 0, 52, 1, 56, 0, 55, 1, 55, 0, 57, 1, 64, 0, 63, 1, 69, 0, 71, 1, 70, 0, 72, 1, 78, 0, 79, 1, 79, 0, 80, 1, 83, 0, 84, 1, 84, 0, 85, 1, 91, 0, 92, 1, 65, 1, 96, 1, 93, 0, 98, 1, 99, 0, 101, 1, 55, 0, 102, 1, 45, 1, 47, 2, 44, 0, 49, 2, 40, 0, 49, 4])
+nodes = Array[OScriptNode]([SubResource("OScriptNodeFunctionEntry_rhlpq"), SubResource("OScriptNodeFunctionResult_mwwuh"), SubResource("OScriptNodeCallMemberFunction_eptq3"), SubResource("OScriptNodeCallMemberFunction_7dv1d"), SubResource("OScriptNodeCallMemberFunction_er1xc"), SubResource("OScriptNodePromotableOperator_r7ruc"), SubResource("OScriptNodeDecompose_ma5gl"), SubResource("OScriptNodeComposeFrom_yv4iy"), SubResource("OScriptNodeCallMemberFunction_fbmig"), SubResource("OScriptNodeDecompose_tatgu"), SubResource("OScriptNodePromotableOperator_fonmn"), SubResource("OScriptNodeSceneNode_amoxx"), SubResource("OScriptNodeCallMemberFunction_b620o"), SubResource("OScriptNodeCallMemberFunction_eed1o"), SubResource("OScriptNodeCallMemberFunction_2ufx8"), SubResource("OScriptNodeCallMemberFunction_n0aid"), SubResource("OScriptNodeCallMemberFunction_mi881"), SubResource("OScriptNodeSceneNode_xx6st"), SubResource("OScriptNodeCallMemberFunction_qx7my"), SubResource("OScriptNodeEmitMemberSignal_bx003"), SubResource("OScriptNodeEvent_3onnl"), SubResource("OScriptNodePromotableOperator_xx6st"), SubResource("OScriptNodeSceneNode_oqe53"), SubResource("OScriptNodeBranch_hn5xw"), SubResource("OScriptNodeCallScriptFunction_btmy7"), SubResource("OScriptNodeFunctionEntry_q1cg7"), SubResource("OScriptNodeFunctionResult_hv0ah"), SubResource("OScriptNodeSceneNode_14lwa"), SubResource("OScriptNodeVariableSet_bcgj3"), SubResource("OScriptNodeBranch_a0rqm"), SubResource("OScriptNodeVariableGet_d6goj"), SubResource("OScriptNodeFunctionEntry_btmy7"), SubResource("OScriptNodeFunctionResult_q1cg7"), SubResource("OScriptNodeSceneNode_l85yl"), SubResource("OScriptNodeSceneNode_rwd8u"), SubResource("OScriptNodeCallMemberFunction_hn5xw"), SubResource("OScriptNodeCallMemberFunction_btmy7"), SubResource("OScriptNodeEvent_14lwa"), SubResource("OScriptNodeSceneNode_gs8yv"), SubResource("OScriptNodePromotableOperator_8fo4y"), SubResource("OScriptNodeBranch_s4xyp"), SubResource("OScriptNodeEvent_mhgj4"), SubResource("OScriptNodeSceneNode_hn5xw"), SubResource("OScriptNodePromotableOperator_btmy7"), SubResource("OScriptNodeBranch_q1cg7"), SubResource("OScriptNodeSceneNode_a0rqm"), SubResource("OScriptNodeCallMemberFunction_d6goj"), SubResource("OScriptNodeCallMemberFunction_02j3t"), SubResource("OScriptNodeCallMemberFunction_1v0lq"), SubResource("OScriptNodeCallMemberFunction_wps53"), SubResource("OScriptNodePromotableOperator_c2etx"), SubResource("OScriptNodeSceneNode_vbpv0"), SubResource("OScriptNodeDecompose_01bfx"), SubResource("OScriptNodePromotableOperator_05iyb"), SubResource("OScriptNodeBranch_pxc2e"), SubResource("OScriptNodeNew_ikuq5"), SubResource("OScriptNodeCallMemberFunction_2nc1m"), SubResource("OScriptNodeCallMemberFunction_kxksl"), SubResource("OScriptNodeDecompose_l48dh"), SubResource("OScriptNodePrintString_m7x51"), SubResource("OScriptNodeCallScriptFunction_xx6st")])
 graphs = Array[OScriptGraph]([SubResource("OScriptGraph_10o0e"), SubResource("OScriptGraph_amocf"), SubResource("OScriptGraph_rwd8u"), SubResource("OScriptGraph_hn5xw")])

@@ -1,4 +1,4 @@
-[orchestration type="OScript" load_steps=48 format=4 uid="uid://b560oo80d5vyi"]
+[orchestration type="OScript" load_steps=52 format=4 uid="uid://b560oo80d5vyi"]
 
 [obj type="OScriptFunction" id="OScriptFunction_2rwp6"]
 guid = "082D1257-8FB2-4A5D-9192-DAB6F6A5E692"
@@ -35,11 +35,18 @@ method = {
 user_defined = true
 id = 50
 
+[obj type="OScriptFunction" id="OScriptFunction_fcv5n"]
+guid = "D07361C8-6D2F-43E9-9C89-14F28627636B"
+method = {
+"name": &"_on_exit_pressed"
+}
+id = 75
+
 [obj type="OScriptGraph" id="OScriptGraph_10o0e"]
 graph_name = &"EventGraph"
 flags = 8
-nodes = Array[int]([10, 12, 13, 22, 23, 29, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 52])
-functions = Array[int]([29, 42])
+nodes = Array[int]([10, 12, 13, 22, 23, 29, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 52, 75, 76, 77])
+functions = Array[int]([29, 42, 75])
 
 [obj type="OScriptGraph" id="OScriptGraph_kukqi"]
 graph_name = &"inputEvent"
@@ -1115,10 +1122,88 @@ pin_data = Array[Dictionary]([{
 "target_class": "SceneTree"
 }])
 
+[obj type="OScriptNodeEvent" id="OScriptNodeEvent_4v6gu"]
+function_id = "D07361C8-6D2F-43E9-9C89-14F28627636B"
+id = 75
+position = Vector2(200, 340)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_kukqi"]
+function_name = &"quit"
+target_class_name = "SceneTree"
+target_type = 24
+flags = 520
+method = {
+"name": &"quit",
+"default_args": [0],
+"args": [{
+"name": &"exit_code",
+"type": 2
+}]
+}
+chain = false
+id = 76
+size = Vector2(245, 174)
+position = Vector2(620, 360)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "SceneTree",
+"target_class": "SceneTree"
+}, {
+"pin_name": &"exit_code",
+"type": 2,
+"flags": 2,
+"dv": 0
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_5d2l8"]
+function_name = &"get_tree"
+target_class_name = "Node"
+target_type = 24
+flags = 522
+method = {
+"name": &"get_tree",
+"return": {
+"type": 24,
+"class_name": &"SceneTree"
+},
+"flags": 5
+}
+chain = false
+id = 77
+position = Vector2(220, 500)
+pin_data = Array[Dictionary]([{
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "Node",
+"target_class": "Node"
+}, {
+"pin_name": &"return_value",
+"type": 24,
+"dir": 1,
+"flags": 2,
+"label": "SceneTree",
+"target_class": "SceneTree"
+}])
+
 [resource]
 base_type = &"Node"
 description = "Base template for Node with default Godot cycle methods."
-functions = Array[OScriptFunction]([SubResource("OScriptFunction_2rwp6"), SubResource("OScriptFunction_eicpd"), SubResource("OScriptFunction_myx47")])
-connections = Array[int]([34, 0, 10, 0, 22, 0, 12, 0, 10, 0, 13, 0, 31, 0, 22, 0, 52, 0, 31, 0, 12, 0, 36, 0, 42, 0, 43, 0, 43, 1, 44, 0, 72, 0, 51, 0, 55, 1, 51, 0, 63, 1, 51, 0, 64, 1, 51, 0, 65, 1, 51, 0, 29, 0, 52, 0, 54, 0, 53, 0, 56, 0, 55, 0, 50, 0, 56, 0, 57, 0, 60, 0, 58, 0, 61, 0, 59, 0, 62, 0, 56, 1, 63, 0, 56, 2, 64, 0, 56, 3, 65, 0, 55, 0, 67, 0, 63, 0, 68, 0, 64, 0, 69, 0, 65, 0, 70, 0, 67, 0, 72, 0, 70, 0, 73, 0, 34, 0, 12, 1, 31, 1, 22, 1, 29, 1, 31, 1, 35, 0, 36, 1, 53, 0, 55, 1, 60, 0, 63, 1, 61, 0, 64, 1, 62, 0, 65, 1, 66, 0, 67, 1, 66, 0, 68, 1, 66, 0, 69, 1, 66, 0, 70, 1, 74, 0, 73, 1, 13, 0, 12, 2, 10, 0, 36, 2])
-nodes = Array[OScriptNode]([SubResource("OScriptNodeCallMemberFunction_6eyaj"), SubResource("OScriptNodePropertySet_8u653"), SubResource("OScriptNodePromotableOperator_bwtow"), SubResource("OScriptNodeBranch_flunn"), SubResource("OScriptNodeComment_wcljn"), SubResource("OScriptNodeEvent_bx003"), SubResource("OScriptNodeCallMemberFunction_alfga"), SubResource("OScriptNodeSceneNode_myx47"), SubResource("OScriptNodeCallMemberFunction_myx47"), SubResource("OScriptNodePropertySet_kukqi"), SubResource("OScriptNodeSceneNode_reaf4"), SubResource("OScriptNodeSceneNode_vxb87"), SubResource("OScriptNodeSceneNode_ktrfw"), SubResource("OScriptNodeSceneNode_l5xe1"), SubResource("OScriptNodeSceneNode_u0bpj"), SubResource("OScriptNodeEvent_hvshs"), SubResource("OScriptNodeSwitchEnum_myx47"), SubResource("OScriptNodePrintString_kukqi"), SubResource("OScriptNodeFunctionEntry_5d2l8"), SubResource("OScriptNodeFunctionResult_7l7mv"), SubResource("OScriptNodeCallScriptFunction_v4r4p"), SubResource("OScriptNodeCallMemberFunction_1s2dm"), SubResource("OScriptNodeSceneNode_88e76"), SubResource("OScriptNodeBranch_knqa7"), SubResource("OScriptNodeSequence_71k7c"), SubResource("OScriptNodeSceneNode_cmnsq"), SubResource("OScriptNodeSceneNode_ofnjo"), SubResource("OScriptNodeSceneNode_1rgno"), SubResource("OScriptNodeCallMemberFunction_4hnlu"), SubResource("OScriptNodeCallMemberFunction_3o3g3"), SubResource("OScriptNodeCallMemberFunction_h5b1d"), SubResource("OScriptNodeBranch_avs0h"), SubResource("OScriptNodeBranch_ar2xs"), SubResource("OScriptNodeBranch_jkjer"), SubResource("OScriptNodeSceneNode_kukqi"), SubResource("OScriptNodePropertySet_5d2l8"), SubResource("OScriptNodePropertySet_7l7mv"), SubResource("OScriptNodePropertySet_v4r4p"), SubResource("OScriptNodePropertySet_1s2dm"), SubResource("OScriptNodeInstantiateScene_l6cm7"), SubResource("OScriptNodeCallMemberFunction_2rwp6"), SubResource("OScriptNodeCallMemberFunction_bx003")])
+functions = Array[OScriptFunction]([SubResource("OScriptFunction_2rwp6"), SubResource("OScriptFunction_eicpd"), SubResource("OScriptFunction_myx47"), SubResource("OScriptFunction_fcv5n")])
+connections = Array[int]([34, 0, 10, 0, 22, 0, 12, 0, 10, 0, 13, 0, 31, 0, 22, 0, 52, 0, 31, 0, 12, 0, 36, 0, 42, 0, 43, 0, 43, 1, 44, 0, 72, 0, 51, 0, 55, 1, 51, 0, 63, 1, 51, 0, 64, 1, 51, 0, 65, 1, 51, 0, 29, 0, 52, 0, 54, 0, 53, 0, 56, 0, 55, 0, 50, 0, 56, 0, 57, 0, 60, 0, 58, 0, 61, 0, 59, 0, 62, 0, 56, 1, 63, 0, 56, 2, 64, 0, 56, 3, 65, 0, 55, 0, 67, 0, 63, 0, 68, 0, 64, 0, 69, 0, 65, 0, 70, 0, 67, 0, 72, 0, 70, 0, 73, 0, 75, 0, 76, 0, 34, 0, 12, 1, 31, 1, 22, 1, 29, 1, 31, 1, 35, 0, 36, 1, 53, 0, 55, 1, 60, 0, 63, 1, 61, 0, 64, 1, 62, 0, 65, 1, 66, 0, 67, 1, 66, 0, 68, 1, 66, 0, 69, 1, 66, 0, 70, 1, 74, 0, 73, 1, 77, 0, 76, 1, 13, 0, 12, 2, 10, 0, 36, 2])
+nodes = Array[OScriptNode]([SubResource("OScriptNodeCallMemberFunction_6eyaj"), SubResource("OScriptNodePropertySet_8u653"), SubResource("OScriptNodePromotableOperator_bwtow"), SubResource("OScriptNodeBranch_flunn"), SubResource("OScriptNodeComment_wcljn"), SubResource("OScriptNodeEvent_bx003"), SubResource("OScriptNodeCallMemberFunction_alfga"), SubResource("OScriptNodeSceneNode_myx47"), SubResource("OScriptNodeCallMemberFunction_myx47"), SubResource("OScriptNodePropertySet_kukqi"), SubResource("OScriptNodeSceneNode_reaf4"), SubResource("OScriptNodeSceneNode_vxb87"), SubResource("OScriptNodeSceneNode_ktrfw"), SubResource("OScriptNodeSceneNode_l5xe1"), SubResource("OScriptNodeSceneNode_u0bpj"), SubResource("OScriptNodeEvent_hvshs"), SubResource("OScriptNodeSwitchEnum_myx47"), SubResource("OScriptNodePrintString_kukqi"), SubResource("OScriptNodeFunctionEntry_5d2l8"), SubResource("OScriptNodeFunctionResult_7l7mv"), SubResource("OScriptNodeCallScriptFunction_v4r4p"), SubResource("OScriptNodeCallMemberFunction_1s2dm"), SubResource("OScriptNodeSceneNode_88e76"), SubResource("OScriptNodeBranch_knqa7"), SubResource("OScriptNodeSequence_71k7c"), SubResource("OScriptNodeSceneNode_cmnsq"), SubResource("OScriptNodeSceneNode_ofnjo"), SubResource("OScriptNodeSceneNode_1rgno"), SubResource("OScriptNodeCallMemberFunction_4hnlu"), SubResource("OScriptNodeCallMemberFunction_3o3g3"), SubResource("OScriptNodeCallMemberFunction_h5b1d"), SubResource("OScriptNodeBranch_avs0h"), SubResource("OScriptNodeBranch_ar2xs"), SubResource("OScriptNodeBranch_jkjer"), SubResource("OScriptNodeSceneNode_kukqi"), SubResource("OScriptNodePropertySet_5d2l8"), SubResource("OScriptNodePropertySet_7l7mv"), SubResource("OScriptNodePropertySet_v4r4p"), SubResource("OScriptNodePropertySet_1s2dm"), SubResource("OScriptNodeInstantiateScene_l6cm7"), SubResource("OScriptNodeCallMemberFunction_2rwp6"), SubResource("OScriptNodeCallMemberFunction_bx003"), SubResource("OScriptNodeEvent_4v6gu"), SubResource("OScriptNodeCallMemberFunction_kukqi"), SubResource("OScriptNodeCallMemberFunction_5d2l8")])
 graphs = Array[OScriptGraph]([SubResource("OScriptGraph_10o0e"), SubResource("OScriptGraph_kukqi")])

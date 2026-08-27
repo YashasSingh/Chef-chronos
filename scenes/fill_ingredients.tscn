@@ -1,7 +1,47 @@
 [gd_scene format=3 uid="uid://c08q287l76xfp"]
 
+[ext_resource type="Texture2D" uid="uid://den4np2jwu6wx" path="res://Sprites/bowl.png" id="1_tv5ad"]
+[ext_resource type="Script" uid="uid://c3b4xc3dj706d" path="res://scenes/fill_ingredients.torch" id="1_umqvp"]
+[ext_resource type="Texture2D" uid="uid://yhh8bh7j1eqa" path="res://Sprites/flour.png" id="2_dlpos"]
+[ext_resource type="Texture2D" uid="uid://fo0jwv2ol25h" path="res://Sprites/cornstarch.png" id="3_dlpos"]
+
 [node name="FillIngredients" type="Node2D" unique_id=1580233142]
+position = Vector2(280, 456)
+scale = Vector2(0.3, 0.3)
+script = ExtResource("1_umqvp")
 
 [node name="Pour" type="Node2D" parent="." unique_id=1624290037]
 
+[node name="ProgressBar" type="ProgressBar" parent="Pour" unique_id=982449139]
+offset_left = 680.00006
+offset_top = -1224.0001
+offset_right = 812.00006
+offset_bottom = -333.00012
+rotation = 0.69464105
+allow_greater = true
+fill_mode = 3
+metadata/_edit_use_anchors_ = true
+
 [node name="FillContainer" type="Node2D" parent="." unique_id=1523784130]
+
+[node name="bowl" type="Sprite2D" parent="FillContainer" unique_id=378176828]
+scale = Vector2(2.7169812, 2.7169812)
+texture = ExtResource("1_tv5ad")
+
+[node name="Node" type="Node2D" parent="." unique_id=371927058]
+
+[node name="Flour" type="Sprite2D" parent="Node" unique_id=2134658895]
+position = Vector2(879.99994, -1416)
+rotation = -2.4626596
+scale = Vector2(1.535117, 1.5351169)
+texture = ExtResource("2_dlpos")
+
+[node name="cornstarch" type="Sprite2D" parent="Node" unique_id=724388896]
+position = Vector2(959.99994, -1493.3333)
+rotation = 3.8205256
+scale = Vector2(2.6191778, 2.619178)
+texture = ExtResource("3_dlpos")
+region_enabled = true
+region_rect = Rect2(23, 22, 196, 270)
+
+[connection signal="value_changed" from="Pour/ProgressBar" to="." method="_on_progress_bar_value_changed"]

@@ -2,11 +2,12 @@
 
 [ext_resource type="Script" uid="uid://bloy00kgbt74h" path="res://OrchestratorScripts/cook_fight.torch" id="1_cy083"]
 [ext_resource type="Texture2D" uid="uid://d2quugijv0gg4" path="res://Sprites/ea77bbb79ed79c8e1bc51317af5135ff.jpg" id="1_uuhge"]
-[ext_resource type="Texture2D" uid="uid://bu3gisdce63fl" path="res://Sprites/cuttingboard.png" id="3_bcgj3"]
+[ext_resource type="Texture2D" uid="uid://bu3gisdce63fl" path="res://Sprites/cuttingboard.png" id="3_a0rqm"]
 [ext_resource type="PackedScene" uid="uid://bhemewiqx5tvp" path="res://scenes/clock.tscn" id="3_reaf4"]
 [ext_resource type="PackedScene" uid="uid://cjme6x2qxilx" path="res://scenes/pause_menu.tscn" id="4_bcgj3"]
 [ext_resource type="PackedScene" uid="uid://cwdjqu18dn1y" path="res://scenes/ck_breast.tscn" id="5_bcgj3"]
 [ext_resource type="PackedScene" uid="uid://bmilijrt53yrm" path="res://scenes/knife.tscn" id="7_a0rqm"]
+[ext_resource type="PackedScene" uid="uid://c08q287l76xfp" path="res://scenes/fill_ingredients.tscn" id="8_a0rqm"]
 
 [node name="CookFight" type="Node2D" unique_id=654211347]
 script = ExtResource("1_cy083")
@@ -18,8 +19,9 @@ texture = ExtResource("1_uuhge")
 
 [node name="BoardSprite" type="Sprite2D" parent="." unique_id=317116649]
 position = Vector2(0.25, 0)
-scale = Vector2(1.8493334, 1.9896373)
-texture = ExtResource("3_bcgj3")
+scale = Vector2(1.7626456, 1.896373)
+texture = ExtResource("3_a0rqm")
+region_rect = Rect2(467, 96, 1963, 1759)
 
 [node name="Clock" parent="." unique_id=1049672540 instance=ExtResource("3_reaf4")]
 position = Vector2(-497, -252)
@@ -27,8 +29,10 @@ scale = Vector2(0.3, 0.3)
 
 [node name="CKBreast" parent="." unique_id=1815452816 instance=ExtResource("5_bcgj3")]
 
+[node name="FillIngredients" parent="." unique_id=1580233142 instance=ExtResource("8_a0rqm")]
+
 [node name="Knife" parent="." unique_id=1639673893 instance=ExtResource("7_a0rqm")]
-position = Vector2(315, -2)
+position = Vector2(499, -72.99999)
 scale = Vector2(0.7, 0.7)
 
 [node name="PauseMenu" parent="." unique_id=726585172 instance=ExtResource("4_bcgj3")]

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dg6tubifr1mi0"]
 
-[ext_resource type="Script" uid="uid://cdt773kg4218m" path="res://scenes/spice_shake.torch" id="1_qx7my"]
+[ext_resource type="Script" uid="uid://1m1oplvopdn4" path="res://OrchestratorScripts/spice_shake.torch" id="1_qx7my"]
 [ext_resource type="AudioStream" uid="uid://b11gyyr40niwm" path="res://sounds/saltshake.mp3" id="2_n36mn"]
 [ext_resource type="AudioStream" uid="uid://x7yxasb1hhnh" path="res://sounds/meldix-success-340660.mp3" id="3_b6thq"]
 [ext_resource type="Texture2D" uid="uid://jr4f6crl6ilg" path="res://Sprites/listen.png" id="4_p8am8"]
