@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bmilijrt53yrm"]
 
-[ext_resource type="Script" uid="uid://c8awukbtk8pfu" path="res://OrchestratorScripts/knife.torch" id="1_syuqf"]
+[ext_resource type="Script" path="res://scripts/knife.gd" id="1_syuqf"]
 [ext_resource type="Texture2D" uid="uid://45b6vtuikyip" path="res://Sprites/knifesprite.png" id="1_ufhdc"]
 
 [node name="Knife" type="CharacterBody2D" unique_id=680325788]
