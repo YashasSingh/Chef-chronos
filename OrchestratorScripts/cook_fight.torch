@@ -1,4 +1,4 @@
-[orchestration type="OScript" load_steps=10 format=4 uid="uid://bloy00kgbt74h"]
+[orchestration type="OScript" load_steps=17 format=4 uid="uid://bloy00kgbt74h"]
 
 [obj type="OScriptFunction" id="OScriptFunction_orolp"]
 guid = "AC7536EC-5ACF-484F-AB39-2E2EF4568955"
@@ -16,17 +16,38 @@ method = {
 user_defined = true
 id = 5
 
+[obj type="OScriptFunction" id="OScriptFunction_5d2l8"]
+guid = "F972F705-E92E-40B6-8C6D-0FF1462AA4BC"
+method = {
+"name": &"_on_pause_menu_restart"
+}
+id = 7
+
+[obj type="OScriptFunction" id="OScriptFunction_02j3t"]
+guid = "115F889C-1711-4340-96E2-FA191E695AED"
+method = {
+"name": &"restartcheckpoint"
+}
+user_defined = true
+id = 8
+
 [obj type="OScriptGraph" id="OScriptGraph_10o0e"]
 graph_name = &"EventGraph"
 flags = 8
-nodes = Array[int]([0, 1, 4])
-functions = Array[int]([0])
+nodes = Array[int]([0, 1, 4, 7, 10])
+functions = Array[int]([0, 7])
 
 [obj type="OScriptGraph" id="OScriptGraph_a0rqm"]
 graph_name = &"ChickenFunc"
 flags = 22
 nodes = Array[int]([5, 6])
 functions = Array[int]([5])
+
+[obj type="OScriptGraph" id="OScriptGraph_1v0lq"]
+graph_name = &"restartcheckpoint"
+flags = 22
+nodes = Array[int]([8, 9])
+functions = Array[int]([8])
 
 [obj type="OScriptNodeEvent" id="OScriptNodeEvent_10o0e"]
 function_id = "AC7536EC-5ACF-484F-AB39-2E2EF4568955"
@@ -70,10 +91,53 @@ pin_data = Array[Dictionary]([{
 "flags": 4
 }])
 
+[obj type="OScriptNodeEvent" id="OScriptNodeEvent_7l7mv"]
+function_id = "F972F705-E92E-40B6-8C6D-0FF1462AA4BC"
+id = 7
+position = Vector2(-20, 200)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeFunctionEntry" id="OScriptNodeFunctionEntry_wps53"]
+function_id = "115F889C-1711-4340-96E2-FA191E695AED"
+id = 8
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeFunctionResult" id="OScriptNodeFunctionResult_c2etx"]
+function_id = "115F889C-1711-4340-96E2-FA191E695AED"
+id = 9
+position = Vector2(300, 0)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}])
+
+[obj type="OScriptNodeCallScriptFunction" id="OScriptNodeCallScriptFunction_vbpv0"]
+guid = "115F889C-1711-4340-96E2-FA191E695AED"
+function_name = &"restartcheckpoint"
+flags = 8
+id = 10
+position = Vector2(578.8043212890625, 240.10519409179688)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
 [resource]
 base_type = &"Node"
 description = "Base template for Node with default Godot cycle methods."
-functions = Array[OScriptFunction]([SubResource("OScriptFunction_orolp"), SubResource("OScriptFunction_bcgj3")])
-connections = Array[int]([5, 0, 6, 0])
-nodes = Array[OScriptNode]([SubResource("OScriptNodeEvent_10o0e"), SubResource("OScriptNodeComment_bh8nx"), SubResource("OScriptNodeComment_sra6w"), SubResource("OScriptNodeFunctionEntry_d6goj"), SubResource("OScriptNodeFunctionResult_02j3t")])
-graphs = Array[OScriptGraph]([SubResource("OScriptGraph_10o0e"), SubResource("OScriptGraph_a0rqm")])
+functions = Array[OScriptFunction]([SubResource("OScriptFunction_orolp"), SubResource("OScriptFunction_bcgj3"), SubResource("OScriptFunction_5d2l8"), SubResource("OScriptFunction_02j3t")])
+connections = Array[int]([5, 0, 6, 0, 8, 0, 9, 0, 7, 0, 10, 0])
+nodes = Array[OScriptNode]([SubResource("OScriptNodeEvent_10o0e"), SubResource("OScriptNodeComment_bh8nx"), SubResource("OScriptNodeComment_sra6w"), SubResource("OScriptNodeFunctionEntry_d6goj"), SubResource("OScriptNodeFunctionResult_02j3t"), SubResource("OScriptNodeEvent_7l7mv"), SubResource("OScriptNodeFunctionEntry_wps53"), SubResource("OScriptNodeFunctionResult_c2etx"), SubResource("OScriptNodeCallScriptFunction_vbpv0")])
+graphs = Array[OScriptGraph]([SubResource("OScriptGraph_10o0e"), SubResource("OScriptGraph_a0rqm"), SubResource("OScriptGraph_1v0lq")])

@@ -71,4 +71,7 @@ grow_vertical = 2
 text = "Exit
 "
 
+[connection signal="pressed" from="MenuButtons/Save" to="." method="_on_save_pressed"]
+[connection signal="pressed" from="MenuButtons/RestartSection" to="." method="_on_restart_section_pressed"]
+[connection signal="pressed" from="MenuButtons/Settings" to="." method="_on_settings_pressed"]
 [connection signal="pressed" from="MenuButtons/Exit" to="." method="_on_exit_pressed"]
