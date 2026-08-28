@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cwdjqu18dn1y"]
 
-[ext_resource type="Script" uid="uid://dcf6hcj7tfcws" path="res://OrchestratorScripts/ck_breast.torch" id="1_xx6st"]
+[ext_resource type="Script" path="res://scripts/ck_breast.gd" id="1_xx6st"]
 [ext_resource type="Texture2D" uid="uid://uredkb5jg1uu" path="res://Sprites/chickenbreast.png" id="2_xx6st"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2rwp6"]
@@ -27,26 +27,37 @@ position = Vector2(-79, -2)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_2rwp6")
 
-[node name="Area2D" type="Node2D" parent="." unique_id=1286628104]
+[node name="CutZones" type="Node2D" parent="." unique_id=1286628104]
 scale = Vector2(0.9999998, 0.9999998)
 
-[node name="Area2D" type="Area2D" parent="Area2D" unique_id=1134288275]
+[node name="LeftCut" type="Area2D" parent="CutZones" unique_id=1134288275]
 scale = Vector2(0.99999994, 0.99999994)
 
-[node name="cut1" type="CollisionShape2D" parent="Area2D/Area2D" unique_id=1516478335]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CutZones/LeftCut" unique_id=1516478335]
 position = Vector2(-325.00003, 0)
 scale = Vector2(0.99999964, 0.99999964)
 shape = SubResource("RectangleShape2D_2rwp6")
 disabled = true
 
-[node name="Area2D2" type="Area2D" parent="Area2D" unique_id=332578859]
+[node name="RightCut" type="Area2D" parent="CutZones" unique_id=332578859]
 scale = Vector2(0.9999998, 0.9999998)
 
-[node name="cut2" type="CollisionShape2D" parent="Area2D/Area2D2" unique_id=265816833]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CutZones/RightCut" unique_id=265816833]
 position = Vector2(325.00003, 5.0000005)
 shape = SubResource("RectangleShape2D_bx003")
 disabled = true
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
-[connection signal="body_entered" from="Area2D/Area2D" to="." method="_on_area_2d_body_entered"]
-[connection signal="body_entered" from="Area2D/Area2D2" to="." method="_on_area_2d_2_body_entered"]
+[node name="Pieces" type="Node2D" parent="." unique_id=179217056]
+
+[node name="Piece1" type="Sprite2D" parent="Pieces" unique_id=179217057]
+position = Vector2(0, -180)
+
+[node name="Piece2" type="Sprite2D" parent="Pieces" unique_id=179217058]
+position = Vector2(0, 0)
+
+[node name="Piece3" type="Sprite2D" parent="Pieces" unique_id=179217059]
+position = Vector2(0, 180)
+
+[connection signal="body_entered" from="CutZones/LeftCut" to="." method="_on_left_cut_body_entered"]
+[connection signal="body_entered" from="CutZones/RightCut" to="." method="_on_right_cut_body_entered"]

@@ -4,19 +4,25 @@ fix salt shaker
 set up knife
     @have knife sprite follow cursor
     add collusion boxes on knife
-    cut meat into chucks
+    cut meat into chucks - three-piece chicken split implemented in GDScript
 mallet?
 pour flour into bowl
 pour ingredients
-fry with qte 
+fry with qte - starter section implemented; connect after prep flow
 
 
 cut sections/myster meat atm
     chicken interaction w/ knife
-5 second warning on clock
+5 second warning on clock - next implementation target
     vibration
     updown sizing 
     done all with tween properties
+
+next section priorities
+    connect prep completion to frying scene - implemented
+    add frying result to save/load checkpoint - implemented
+    finish salt shaker timing and feedback - implemented in GDScript
+    add three-piece cut scoring based on cut order and accuracy - basic score implemented
 
 
 

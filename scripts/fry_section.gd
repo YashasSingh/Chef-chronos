@@ -37,6 +37,7 @@ var side: int = 0
 var qte_active: bool = false
 var qte_succeeded: bool = false
 var section_finished: bool = false
+var fry_score: float = 0.0
 
 
 func _ready() -> void:
@@ -104,6 +105,7 @@ func _action_to_key(action: StringName) -> String:
 
 func _flip_chicken() -> void:
 	side = 1
+	fry_score += 0.5
 	chicken.rotation += PI
 	chicken.modulate = Color(0.88, 0.68, 0.45, 1.0)
 	_update_hud("Nice flip. Keep cooking the second side.")
@@ -111,6 +113,11 @@ func _flip_chicken() -> void:
 
 func _remove_chicken() -> void:
 	section_finished = true
+	fry_score += 0.5
+	GameState.save_checkpoint({
+		"scene": "res://fry_section.tscn",
+		"fry_score": fry_score,
+	})
 	var remove_tween := create_tween()
 	remove_tween.set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
 	remove_tween.tween_property(chicken, "position", chicken.position + Vector2(0, -260), 0.8)
