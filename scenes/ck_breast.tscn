@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cwdjqu18dn1y"]
 
-[ext_resource type="Script" path="res://scripts/ck_breast.gd" id="1_xx6st"]
+[ext_resource type="Script" uid="uid://dcf6hcj7tfcws" path="res://OrchestratorScripts/ck_breast.torch" id="1_xx6st"]
 [ext_resource type="Texture2D" uid="uid://uredkb5jg1uu" path="res://Sprites/chickenbreast.png" id="2_xx6st"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2rwp6"]
@@ -22,7 +22,6 @@ scale = Vector2(2.135714, 2.1357143)
 texture = ExtResource("2_xx6st")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=920229488]
-visible = false
 position = Vector2(-79, -2)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_2rwp6")
@@ -47,17 +46,16 @@ position = Vector2(325.00003, 5.0000005)
 shape = SubResource("RectangleShape2D_bx003")
 disabled = true
 
-[connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [node name="Pieces" type="Node2D" parent="." unique_id=179217056]
 
 [node name="Piece1" type="Sprite2D" parent="Pieces" unique_id=179217057]
 position = Vector2(0, -180)
 
 [node name="Piece2" type="Sprite2D" parent="Pieces" unique_id=179217058]
-position = Vector2(0, 0)
 
 [node name="Piece3" type="Sprite2D" parent="Pieces" unique_id=179217059]
 position = Vector2(0, 180)
 
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="body_entered" from="CutZones/LeftCut" to="." method="_on_left_cut_body_entered"]
 [connection signal="body_entered" from="CutZones/RightCut" to="." method="_on_right_cut_body_entered"]

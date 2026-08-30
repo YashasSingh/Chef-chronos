@@ -14,9 +14,9 @@ FrySection (Node2D)                    <- attach scripts/fry_section.gd
 |- QTE (instance of scenes/qte.tscn)   <- leave its child structure unchanged
 `- HUD (CanvasLayer)
    `- Panel (ColorRect)
-      |- StatusLabel (Label)
-      |- CookProgress (ProgressBar)
-      `- HintLabel (Label)
+	  |- StatusLabel (Label)
+	  |- CookProgress (ProgressBar)
+	  `- HintLabel (Label)
 ```
 
 The script expects these exact names because it uses `$Chicken`, `$QTE`, and `$HUD/Panel/...` paths. Keep `QTE` under `FrySection`; keep `HUD` under a `CanvasLayer` so it does not move with the pan or camera.

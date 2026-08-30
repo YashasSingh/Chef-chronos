@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="ChefChronos"
-run/main_scene="uid://cxxqy7bd6xqiu"
+run/main_scene="uid://cm0v2vegnytoq"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 

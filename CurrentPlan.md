@@ -2,9 +2,9 @@ fix salt shaker
 
 
 set up knife
-    @have knife sprite follow cursor
-    add collusion boxes on knife
-    cut meat into chucks - three-piece chicken split implemented in GDScript
+	@have knife sprite follow cursor
+	add collusion boxes on knife
+	cut meat into chucks - three-piece chicken split implemented in GDScript
 mallet?
 pour flour into bowl
 pour ingredients
@@ -12,74 +12,74 @@ fry with qte - starter section implemented; connect after prep flow
 
 
 cut sections/myster meat atm
-    chicken interaction w/ knife
+	chicken interaction w/ knife
 5 second warning on clock - next implementation target
-    vibration
-    updown sizing 
-    done all with tween properties
+	vibration
+	updown sizing 
+	done all with tween properties
 
 next section priorities
-    connect prep completion to frying scene - implemented
-    add frying result to save/load checkpoint - implemented
-    finish salt shaker timing and feedback - implemented in GDScript
-    add three-piece cut scoring based on cut order and accuracy - basic score implemented
+	connect prep completion to frying scene - implemented
+	add frying result to save/load checkpoint - implemented
+	finish salt shaker timing and feedback - implemented in GDScript
+	add three-piece cut scoring based on cut order and accuracy - basic score implemented
 
 
 
 Buttons for menu settings
-    exitgame function
-        @call method used 
-            "quit" is failing
+	exitgame function
+		@call method used 
+			"quit" is failing
 
-        
+		
 
-    hover for aditional info
-    slight glow?
-    @working with gamepad
+	hover for aditional info
+	slight glow?
+	@working with gamepad
 
 Weird lag upon running project
 
 
 Fix knife for meal prep section
-    move knife slowly for higher control
-    equal cutting sections---->higher score for better use
-    Different knives, dull meter? like lies of p
+	move knife slowly for higher control
+	equal cutting sections---->higher score for better use
+	Different knives, dull meter? like lies of p
 
 cutting spring onions, chives and whatever
-    press cut but must move hand as well 
+	press cut but must move hand as well 
 
 slaugtering animals?
-    fish fillets
-    chicken prep
+	fish fillets
+	chicken prep
 
 dictionary for each process
-    how many qte there should be 
-    how to proceed from one spot to the next 
+	how many qte there should be 
+	how to proceed from one spot to the next 
 
 3 sections, ingredients+ prep, cooking, plating
 
-    ingredients+prep
-        cutting onions, faster chopping via tapping
-        measuring ingredients
-        not enought time for all, must leave pick and choose stuff in a triage system
+	ingredients+prep
+		cutting onions, faster chopping via tapping
+		measuring ingredients
+		not enought time for all, must leave pick and choose stuff in a triage system
 
 
-    cooking
-        visual sounds sfx for flip over 
-        blowtorch section
-        use mouse to adjust pan
-            ie pouring oil 
-            flipping stuff
-        baking? must work on this part
+	cooking
+		visual sounds sfx for flip over 
+		blowtorch section
+		use mouse to adjust pan
+			ie pouring oil 
+			flipping stuff
+		baking? must work on this part
 
 
 
-    meal presentaiton
-        progression type mastery
-            ie act 1 doesnt matter 
-            act 3 has the utmost importance
-        place items using mouse
-        guided via ghost sprites 
+	meal presentaiton
+		progression type mastery
+			ie act 1 doesnt matter 
+			act 3 has the utmost importance
+		place items using mouse
+		guided via ghost sprites 
 
 
 3 Acts
@@ -96,11 +96,11 @@ food wars compition that is based on tornament style knockout
 high speed, must be extremly accurate in order to pass
 
 during act 2 jot down notes in prep for act 3
-        auto or actual notes
-        easy mode for will auto set up notes, normal mode sets up a note pad for yourself
+		auto or actual notes
+		easy mode for will auto set up notes, normal mode sets up a note pad for yourself
 Romance options? like hades lol
 
-    
+	
 
 
 
@@ -125,16 +125,16 @@ Set up double check for when qte is instanced but hasnt started and the key stil
 
 
 @wrong qte pressed
-    !upon release of button it causes a failure event 
+	!upon release of button it causes a failure event 
 @wrong qte pressed
-    @upon release of button it causes a failure event 
-    @pressing pause(esc) forces event failure
+	@upon release of button it causes a failure event 
+	@pressing pause(esc) forces event failure
 
 
 
-    8/16
+	8/16
 
-    cute cursor
+	cute cursor
 add performance profiling and fix frame drops
 investigate garbage collection spikes and memory usage
 implement input buffering for gamepad and mouse to reduce missed inputs

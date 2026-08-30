@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://e15ifo6ldbem"]
+
+[ext_resource type="Script" uid="uid://bm3pwkqngf1wo" path="res://scripts/fry_section.gd" id="1_fry"]
+[ext_resource type="Texture2D" uid="uid://uredkb5jg1uu" path="res://Sprites/chickenbreast.png" id="2_chicken"]
+[ext_resource type="PackedScene" uid="uid://ct37i5g178ck1" path="res://scenes/qte.tscn" id="3_qte"]
+[ext_resource type="PackedScene" uid="uid://cjme6x2qxilx" path="res://scenes/pause_menu.tscn" id="4_cc4dh"]
+
+[node name="FrySection" type="Node2D" unique_id=2131524452]
+script = ExtResource("1_fry")
+
+[node name="Background" type="Polygon2D" parent="." unique_id=823391433]
+color = Color(0.08, 0.1, 0.12, 1)
+polygon = PackedVector2Array(-960, -540, 960, -540, 960, 540, -960, 540)
+
+[node name="Pan" type="Polygon2D" parent="." unique_id=301513505]
+color = Color(0.12, 0.13, 0.14, 1)
+polygon = PackedVector2Array(-460, -210, -350, -300, 350, -300, 460, -210, 460, 210, 350, 300, -350, 300, -460, 210)
+
+[node name="Oil" type="Polygon2D" parent="." unique_id=496589816]
+color = Color(0.6, 0.42, 0.16, 0.72)
+polygon = PackedVector2Array(-390, -150, -300, -220, 300, -220, 390, -150, 390, 150, 300, 220, -300, 220, -390, 150)
+
+[node name="Chicken" type="Sprite2D" parent="." unique_id=519880388]
+position = Vector2(0, 20)
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("2_chicken")
+
+[node name="QTE" parent="." unique_id=405934243 instance=ExtResource("3_qte")]
+position = Vector2(0, -180)
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1686447348]
+
+[node name="Panel" type="ColorRect" parent="HUD" unique_id=2026086283]
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 520.0
+offset_bottom = 156.0
+mouse_filter = 2
+color = Color(0.02, 0.03, 0.04, 0.88)
+
+[node name="StatusLabel" type="Label" parent="HUD/Panel" unique_id=1547318085]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 16.0
+offset_right = 476.0
+offset_bottom = 52.0
+theme_override_colors/font_color = Color(1, 0.9, 0.68, 1)
+theme_override_font_sizes/font_size = 20
+text = "Heat the pan and wait for the flip prompt."
+
+[node name="CookProgress" type="ProgressBar" parent="HUD/Panel" unique_id=209830292]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 66.0
+offset_right = 476.0
+offset_bottom = 88.0
+show_percentage = false
+
+[node name="HintLabel" type="Label" parent="HUD/Panel" unique_id=597380349]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 96.0
+offset_right = 476.0
+offset_bottom = 120.0
+theme_override_colors/font_color = Color(0.7, 0.75, 0.78, 1)
+text = "Q: flip    E: take out"
+
+[node name="PauseMenu" parent="." unique_id=190609845 instance=ExtResource("4_cc4dh")]
+visible = false
+scale = Vector2(0.55, 0.55)
+transform = Transform2D(0.55, 0, 0, 0.55, 0, 0)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1829229550]
