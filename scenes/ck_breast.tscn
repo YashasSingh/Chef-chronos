@@ -18,8 +18,11 @@ scale = Vector2(0.2, 0.2)
 script = ExtResource("1_xx6st")
 
 [node name="Breast" type="Sprite2D" parent="." unique_id=1918054952]
+position = Vector2(1899.9999, 899.99994)
 scale = Vector2(2.135714, 2.1357143)
 texture = ExtResource("2_xx6st")
+region_enabled = true
+region_rect = Rect2(0, 0, 699, 354)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=920229488]
 position = Vector2(-79, -2)
@@ -49,13 +52,57 @@ disabled = true
 [node name="Pieces" type="Node2D" parent="." unique_id=179217056]
 
 [node name="Piece1" type="Sprite2D" parent="Pieces" unique_id=179217057]
-position = Vector2(0, -180)
+visible = false
+position = Vector2(-580, 25)
+scale = Vector2(2.1568627, 2.1568627)
+texture = ExtResource("2_xx6st")
+region_enabled = true
+region_rect = Rect2(0, 0, 168, 354)
 
-[node name="Piece2" type="Sprite2D" parent="Pieces" unique_id=179217058]
+[node name="Piece2" type="Sprite2D" parent="Pieces" unique_id=297857396]
+visible = false
+position = Vector2(6.1035156e-05, 40)
+scale = Vector2(2.1568627, 2.1568627)
+texture = ExtResource("2_xx6st")
+region_enabled = true
+region_rect = Rect2(232, 0, 184, 368)
 
-[node name="Piece3" type="Sprite2D" parent="Pieces" unique_id=179217059]
-position = Vector2(0, 180)
+[node name="Piece3" type="Sprite2D" parent="Pieces" unique_id=1931679948]
+visible = false
+position = Vector2(549.41174, 71.127426)
+scale = Vector2(1.7867647, 2.0566924)
+texture = ExtResource("2_xx6st")
+region_enabled = true
+region_rect = Rect2(456, 40, 240, 322)
+
+[node name="Sprite23" type="Sprite2D" parent="Pieces" unique_id=161933377]
+visible = false
+position = Vector2(335, 20.000002)
+scale = Vector2(2.1288512, 2.1288514)
+texture = ExtResource("2_xx6st")
+region_enabled = true
+region_rect = Rect2(264, 0, 435, 357)
+
+[node name="Sprite12" type="Sprite2D" parent="Pieces" unique_id=1861139636]
+visible = false
+position = Vector2(-295, 9.999999)
+scale = Vector2(2.1288512, 2.1288512)
+texture = ExtResource("2_xx6st")
+region_enabled = true
+region_rect = Rect2(0, 0, 472, 357)
+
+[node name="Label" type="Label" parent="." unique_id=1977161657]
+visible = false
+offset_left = -139.99998
+offset_top = -465.0
+offset_right = 324.0
+offset_bottom = -379.0
+rotation = 0.3001551
+theme_override_font_sizes/font_size = 62
+text = "Cut the chicken"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
 [connection signal="body_entered" from="CutZones/LeftCut" to="." method="_on_left_cut_body_entered"]
 [connection signal="body_entered" from="CutZones/RightCut" to="." method="_on_right_cut_body_entered"]

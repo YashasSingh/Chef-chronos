@@ -1,4 +1,4 @@
-[orchestration type="OScript" load_steps=31 format=4 uid="uid://c8awukbtk8pfu"]
+[orchestration type="OScript" load_steps=39 format=4 uid="uid://c8awukbtk8pfu"]
 
 [obj type="OScriptFunction" id="OScriptFunction_amocf"]
 guid = "AA5ED271-E2F6-438B-93E1-C1627E50F998"
@@ -35,11 +35,25 @@ method = {
 }
 id = 17
 
+[obj type="OScriptFunction" id="OScriptFunction_mwwuh"]
+guid = "5B24D75B-EA2B-403F-8AD7-94C55F9DC762"
+method = {
+"name": &"_on_area_2d_mouse_entered"
+}
+id = 50
+
+[obj type="OScriptFunction" id="OScriptFunction_7a2es"]
+guid = "1D48B7DF-B549-438E-8BB6-B526F242C12E"
+method = {
+"name": &"_on_area_2d_mouse_exited"
+}
+id = 51
+
 [obj type="OScriptGraph" id="OScriptGraph_10o0e"]
 graph_name = &"EventGraph"
 flags = 8
-nodes = Array[int]([1, 6, 7, 8, 17, 18, 19, 20, 40, 41, 42, 43])
-functions = Array[int]([6, 17])
+nodes = Array[int]([1, 6, 7, 8, 17, 18, 19, 20, 40, 41, 42, 43, 45, 46, 48, 49, 50, 51])
+functions = Array[int]([6, 17, 50, 51])
 
 [obj type="OScriptGraph" id="OScriptGraph_amocf"]
 graph_name = &"FollowMouse"
@@ -633,6 +647,128 @@ pin_data = Array[Dictionary]([{
 "flags": 4
 }])
 
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_3onnl"]
+node_path = NodePath("Label")
+target_class_name = "Label"
+id = 45
+position = Vector2(-80, 140)
+pin_data = Array[Dictionary]([{
+"pin_name": &"Label",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "Label"
+}])
+metadata/__base_node_relative = Object(CharacterBody2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(1, 1),"skew":0.0,"disable_mode":0,"collision_layer":1,"collision_mask":1,"collision_priority":1.0,"input_pickable":false,"motion_mode":0,"up_direction":Vector2(0, -1),"velocity":Vector2(0, 0),"slide_on_ceiling":true,"max_slides":4,"wall_min_slide_angle":0.2617993950843811,"floor_stop_on_slope":true,"floor_constant_speed":false,"floor_block_on_wall":true,"floor_max_angle":0.7853981852531433,"floor_snap_length":1.0,"platform_on_leave":0,"platform_floor_layers":4294967295,"platform_wall_layers":0,"safe_margin":0.07999999821186066,"script":null)
+
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_agaiu"]
+function_name = &"set_visible"
+target_class_name = "CanvasItem"
+target_type = 24
+flags = 520
+method = {
+"name": &"set_visible",
+"args": [{
+"name": &"visible",
+"type": 1
+}]
+}
+chain = false
+id = 46
+size = Vector2(226, 170)
+position = Vector2(273.182373046875, 296.2159423828125)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "CanvasItem",
+"target_class": "CanvasItem"
+}, {
+"pin_name": &"visible",
+"type": 1,
+"flags": 2,
+"dv": true
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeCallMemberFunction" id="OScriptNodeCallMemberFunction_syuqf"]
+function_name = &"set_visible"
+target_class_name = "CanvasItem"
+target_type = 24
+flags = 520
+method = {
+"name": &"set_visible",
+"args": [{
+"name": &"visible",
+"type": 1
+}]
+}
+chain = false
+id = 48
+size = Vector2(226, 170)
+position = Vector2(80, -240)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"target",
+"type": 24,
+"flags": 2050,
+"label": "CanvasItem",
+"target_class": "CanvasItem"
+}, {
+"pin_name": &"visible",
+"type": 1,
+"flags": 2,
+"dv": false
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeSceneNode" id="OScriptNodeSceneNode_amocf"]
+node_path = NodePath("Label")
+target_class_name = "Label"
+id = 49
+position = Vector2(-260, -400)
+pin_data = Array[Dictionary]([{
+"pin_name": &"Label",
+"type": 24,
+"dir": 1,
+"flags": 2050,
+"target_class": "Label"
+}])
+metadata/__base_node_relative = Object(CharacterBody2D,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","visible":true,"modulate":Color(1, 1, 1, 1),"self_modulate":Color(1, 1, 1, 1),"show_behind_parent":false,"top_level":false,"oversampling_with_scale":0,"light_mask":1,"visibility_layer":1,"z_index":0,"z_as_relative":true,"y_sort_enabled":false,"texture_filter":0,"texture_repeat":0,"material":null,"use_parent_material":false,"position":Vector2(0, 0),"rotation":0.0,"scale":Vector2(1, 1),"skew":0.0,"disable_mode":0,"collision_layer":1,"collision_mask":1,"collision_priority":1.0,"input_pickable":false,"motion_mode":0,"up_direction":Vector2(0, -1),"velocity":Vector2(0, 0),"slide_on_ceiling":true,"max_slides":4,"wall_min_slide_angle":0.2617993950843811,"floor_stop_on_slope":true,"floor_constant_speed":false,"floor_block_on_wall":true,"floor_max_angle":0.7853981852531433,"floor_snap_length":1.0,"platform_on_leave":0,"platform_floor_layers":4294967295,"platform_wall_layers":0,"safe_margin":0.07999999821186066,"script":null)
+
+
+[obj type="OScriptNodeEvent" id="OScriptNodeEvent_5w0et"]
+function_id = "5B24D75B-EA2B-403F-8AD7-94C55F9DC762"
+id = 50
+position = Vector2(-340, 240)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeEvent" id="OScriptNodeEvent_kol1t"]
+function_id = "1D48B7DF-B549-438E-8BB6-B526F242C12E"
+id = 51
+position = Vector2(-420, -160)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
 [obj type="OScriptVariable" id="OScriptVariable_syuqf"]
 name = "Knifetoggle"
 category = "Default"
@@ -655,7 +791,7 @@ default_value = 0.1
 base_type = &"Node"
 description = "Base template for Node with default Godot cycle methods."
 variables = Array[OScriptVariable]([SubResource("OScriptVariable_syuqf"), SubResource("OScriptVariable_mwwuh")])
-functions = Array[OScriptFunction]([SubResource("OScriptFunction_amocf"), SubResource("OScriptFunction_syuqf"), SubResource("OScriptFunction_rhlpq")])
-connections = Array[int]([6, 0, 7, 0, 7, 0, 8, 0, 33, 0, 12, 0, 39, 0, 12, 0, 8, 0, 18, 0, 19, 0, 20, 0, 38, 0, 30, 0, 11, 0, 31, 0, 31, 0, 33, 0, 30, 0, 34, 0, 38, 0, 35, 0, 17, 0, 40, 0, 18, 0, 41, 0, 6, 1, 7, 1, 7, 1, 8, 1, 20, 0, 18, 1, 32, 0, 31, 1, 38, 0, 33, 1, 35, 0, 34, 1, 38, 0, 39, 1, 20, 0, 41, 1, 34, 0, 33, 2, 36, 0, 34, 2, 42, 0, 43, 3])
-nodes = Array[OScriptNode]([SubResource("OScriptNodeComment_bh8nx"), SubResource("OScriptNodeEvent_rhlpq"), SubResource("OScriptNodeCallMemberFunction_mwwuh"), SubResource("OScriptNodeBranch_5w0et"), SubResource("OScriptNodeFunctionEntry_mwwuh"), SubResource("OScriptNodeFunctionResult_5w0et"), SubResource("OScriptNodeEvent_mwwuh"), SubResource("OScriptNodeVariableSet_syuqf"), SubResource("OScriptNodeVariableGet_amocf"), SubResource("OScriptNodePromotableOperator_rhlpq"), SubResource("OScriptNodeCallMemberFunction_l85yl"), SubResource("OScriptNodeBranch_rwd8u"), SubResource("OScriptNodeVariableGet_hn5xw"), SubResource("OScriptNodeCallMemberFunction_btmy7"), SubResource("OScriptNodeCallBuiltinFunction_q1cg7"), SubResource("OScriptNodePropertyGet_hv0ah"), SubResource("OScriptNodeVariableGet_14lwa"), SubResource("OScriptNodeSceneNode_a8b0v"), SubResource("OScriptNodeCallMemberFunction_0gs78"), SubResource("OScriptNodeCallScriptFunction_qao5s"), SubResource("OScriptNodePrintString_rj1px"), SubResource("OScriptNodeSceneNode_xx6st"), SubResource("OScriptNodeEmitMemberSignal_oqe53")])
+functions = Array[OScriptFunction]([SubResource("OScriptFunction_amocf"), SubResource("OScriptFunction_syuqf"), SubResource("OScriptFunction_rhlpq"), SubResource("OScriptFunction_mwwuh"), SubResource("OScriptFunction_7a2es")])
+connections = Array[int]([6, 0, 7, 0, 7, 0, 8, 0, 33, 0, 12, 0, 39, 0, 12, 0, 8, 0, 18, 0, 19, 0, 20, 0, 38, 0, 30, 0, 11, 0, 31, 0, 31, 0, 33, 0, 30, 0, 34, 0, 38, 0, 35, 0, 17, 0, 40, 0, 18, 0, 41, 0, 50, 0, 46, 0, 51, 0, 48, 0, 6, 1, 7, 1, 7, 1, 8, 1, 20, 0, 18, 1, 32, 0, 31, 1, 38, 0, 33, 1, 35, 0, 34, 1, 38, 0, 39, 1, 20, 0, 41, 1, 45, 0, 46, 1, 49, 0, 48, 1, 34, 0, 33, 2, 36, 0, 34, 2, 42, 0, 43, 3])
+nodes = Array[OScriptNode]([SubResource("OScriptNodeComment_bh8nx"), SubResource("OScriptNodeEvent_rhlpq"), SubResource("OScriptNodeCallMemberFunction_mwwuh"), SubResource("OScriptNodeBranch_5w0et"), SubResource("OScriptNodeFunctionEntry_mwwuh"), SubResource("OScriptNodeFunctionResult_5w0et"), SubResource("OScriptNodeEvent_mwwuh"), SubResource("OScriptNodeVariableSet_syuqf"), SubResource("OScriptNodeVariableGet_amocf"), SubResource("OScriptNodePromotableOperator_rhlpq"), SubResource("OScriptNodeCallMemberFunction_l85yl"), SubResource("OScriptNodeBranch_rwd8u"), SubResource("OScriptNodeVariableGet_hn5xw"), SubResource("OScriptNodeCallMemberFunction_btmy7"), SubResource("OScriptNodeCallBuiltinFunction_q1cg7"), SubResource("OScriptNodePropertyGet_hv0ah"), SubResource("OScriptNodeVariableGet_14lwa"), SubResource("OScriptNodeSceneNode_a8b0v"), SubResource("OScriptNodeCallMemberFunction_0gs78"), SubResource("OScriptNodeCallScriptFunction_qao5s"), SubResource("OScriptNodePrintString_rj1px"), SubResource("OScriptNodeSceneNode_xx6st"), SubResource("OScriptNodeEmitMemberSignal_oqe53"), SubResource("OScriptNodeSceneNode_3onnl"), SubResource("OScriptNodeCallMemberFunction_agaiu"), SubResource("OScriptNodeCallMemberFunction_syuqf"), SubResource("OScriptNodeSceneNode_amocf"), SubResource("OScriptNodeEvent_5w0et"), SubResource("OScriptNodeEvent_kol1t")])
 graphs = Array[OScriptGraph]([SubResource("OScriptGraph_10o0e"), SubResource("OScriptGraph_amocf")])

@@ -6,7 +6,9 @@
 [ext_resource type="PackedScene" uid="uid://bhemewiqx5tvp" path="res://scenes/clock.tscn" id="3_reaf4"]
 [ext_resource type="PackedScene" uid="uid://cjme6x2qxilx" path="res://scenes/pause_menu.tscn" id="4_bcgj3"]
 [ext_resource type="PackedScene" uid="uid://cwdjqu18dn1y" path="res://scenes/ck_breast.tscn" id="5_bcgj3"]
+[ext_resource type="Texture2D" uid="uid://den4np2jwu6wx" path="res://Sprites/bowl.png" id="7_02j3t"]
 [ext_resource type="PackedScene" uid="uid://bmilijrt53yrm" path="res://scenes/knife.tscn" id="7_a0rqm"]
+[ext_resource type="PackedScene" path="res://scenes/fried_chicken_countdown.tscn" id="7_d6goj"]
 [ext_resource type="Script" uid="uid://ctm81uwil84ai" path="res://scripts/prep_to_fry.gd" id="9_prep"]
 
 [node name="CookFight" type="Node2D" unique_id=654211347]
@@ -32,6 +34,15 @@ scale = Vector2(0.3, 0.3)
 [node name="Knife" parent="." unique_id=1639673893 instance=ExtResource("7_a0rqm")]
 position = Vector2(499, -72.99999)
 scale = Vector2(0.7, 0.7)
+
+[node name="bowl" type="Sprite2D" parent="." unique_id=507267532]
+position = Vector2(-449, 243)
+scale = Vector2(0.61635226, 0.6163522)
+texture = ExtResource("7_02j3t")
+region_enabled = true
+region_rect = Rect2(31, 21, 380, 250)
+
+[node name="FriedChickenCountdown" parent="." unique_id=468127491 instance=ExtResource("7_d6goj")]
 
 [node name="PrepToFry" type="Node" parent="." unique_id=825556367]
 script = ExtResource("9_prep")

@@ -1,0 +1,166 @@
+[orchestration type="OScript" load_steps=35 format=4 uid="uid://bloy00kgbt74h"]
+
+[obj type="OScriptFunction" id="OScriptFunction_orolp"]
+guid = "AC7536EC-5ACF-484F-AB39-2E2EF4568955"
+method = {
+"name": &"_ready",
+"flags": 8
+}
+id = 0
+
+[obj type="OScriptFunction" id="OScriptFunction_bcgj3"]
+guid = "29461BFE-FB98-4CDF-B903-EBE491B1B6A7"
+method = {
+"name": &"ChickenFunc"
+}
+user_defined = true
+id = 5
+
+[obj type="OScriptFunction" id="OScriptFunction_5d2l8"]
+guid = "F972F705-E92E-40B6-8C6D-0FF1462AA4BC"
+method = {
+"name": &"_on_pause_menu_restart"
+}
+id = 7
+
+[obj type="OScriptFunction" id="OScriptFunction_02j3t"]
+guid = "115F889C-1711-4340-96E2-FA191E695AED"
+method = {
+"name": &"restartcheckpoint"
+}
+user_defined = true
+id = 8
+
+[obj type="OScriptFunction" id="OScriptFunction_a0rqm"]
+guid = "862A16EC-E40F-47B2-8CD3-FFEBB268AF3E"
+method = {
+"name": &"NewFunction"
+}
+user_defined = true
+id = 14
+
+[obj type="OScriptFunction" id="OScriptFunction_d6goj"]
+guid = "52AB4A24-407F-49EF-8360-CC3C668005FC"
+method = {
+"name": &"NewFunction_0"
+}
+user_defined = true
+id = 16
+
+[obj type="OScriptGraph" id="OScriptGraph_10o0e"]
+graph_name = &"EventGraph"
+flags = 8
+nodes = Array[int]([0, 1, 4, 7, 10, 11, 12, 18, 19, 20, 21, 22, 25, 27])
+functions = Array[int]([0, 7])
+
+[obj type="OScriptGraph" id="OScriptGraph_a0rqm"]
+graph_name = &"ChickenFunc"
+flags = 22
+nodes = Array[int]([5, 6])
+functions = Array[int]([5])
+
+[obj type="OScriptGraph" id="OScriptGraph_1v0lq"]
+graph_name = &"restartcheckpoint"
+flags = 22
+nodes = Array[int]([8, 9])
+functions = Array[int]([8])
+
+[obj type="OScriptGraph" id="OScriptGraph_02j3t"]
+graph_name = &"NewFunction"
+flags = 22
+nodes = Array[int]([14, 15])
+functions = Array[int]([14])
+
+[obj type="OScriptGraph" id="OScriptGraph_wps53"]
+graph_name = &"NewFunction_0"
+flags = 22
+nodes = Array[int]([16, 17])
+functions = Array[int]([16])
+
+[obj type="OScriptNodeEvent" id="OScriptNodeEvent_10o0e"]
+function_id = "AC7536EC-5ACF-484F-AB39-2E2EF4568955"
+id = 0
+position = Vector2(-1640, 660)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeComment" id="OScriptNodeComment_bh8nx"]
+comments = "Called when the node enters the scene tree for the first time.
+Replace the function body."
+id = 1
+size = Vector2(443.0001220703125, 230)
+position = Vector2(840, 240)
+
+[obj type="OScriptNodeComment" id="OScriptNodeComment_sra6w"]
+comments = "Called every frame.
+'delta' is the elapsed time since the previous frame."
+id = 4
+size = Vector2(443, 230)
+position = Vector2(220, 740)
+
+[obj type="OScriptNodeFunctionEntry" id="OScriptNodeFunctionEntry_d6goj"]
+function_id = "29461BFE-FB98-4CDF-B903-EBE491B1B6A7"
+id = 5
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeFunctionResult" id="OScriptNodeFunctionResult_02j3t"]
+function_id = "29461BFE-FB98-4CDF-B903-EBE491B1B6A7"
+id = 6
+position = Vector2(300, 0)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}])
+
+[obj type="OScriptNodeEvent" id="OScriptNodeEvent_7l7mv"]
+function_id = "F972F705-E92E-40B6-8C6D-0FF1462AA4BC"
+id = 7
+position = Vector2(-20, 200)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeFunctionEntry" id="OScriptNodeFunctionEntry_wps53"]
+function_id = "115F889C-1711-4340-96E2-FA191E695AED"
+id = 8
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeFunctionResult" id="OScriptNodeFunctionResult_c2etx"]
+function_id = "115F889C-1711-4340-96E2-FA191E695AED"
+id = 9
+position = Vector2(300, 0)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}])
+
+[obj type="OScriptNodeCallScriptFunction" id="OScriptNodeCallScriptFunction_vbpv0"]
+guid = "115F889C-1711-4340-96E2-FA191E695AED"
+function_name = &"restartcheckpoint"
+flags = 8
+id = 10
+position = Vector2(578.8043212890625, 240.10519409179688)
+pin_data = Array[Dictionary]([{
+"pin_name": &"ExecIn",
+"flags": 4
+}, {
+"pin_name": &"ExecOut",
+"dir": 1,
+"flags": 4
+}])
+
+[obj type="OScriptNodeEmitSignal" id="OScriptNodeEmitSignal_eptq3"]
+s

@@ -1,0 +1,19 @@
+[orchestration type="OScript" load_steps=3 format=4 uid="uid://csuamoxdmjxl7"]
+
+[obj type="OScriptGraph" id="OScriptGraph_10o0e"]
+graph_name = &"EventGraph"
+flags = 8
+nodes = Array[int]([4])
+
+[obj type="OScriptNodeComment" id="OScriptNodeComment_sra6w"]
+comments = "Called every frame.
+'delta' is the elapsed time since the previous frame."
+id = 4
+size = Vector2(443, 230)
+position = Vector2(220, 740)
+
+[resource]
+base_type = &"Node"
+description = "Base template for Node with default Godot cycle methods."
+nodes = Array[OScriptNode]([SubResource("OScriptNodeComment_sra6w")])
+graphs = Array[OScriptGraph]([SubResource("OScriptGraph_10o0e")])

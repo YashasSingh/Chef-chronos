@@ -1,10 +1,23 @@
 [gd_scene format=3 uid="uid://bmilijrt53yrm"]
 
-[ext_resource type="Script" path="res://scripts/knife.gd" id="1_syuqf"]
+[ext_resource type="Script" uid="uid://c8awukbtk8pfu" path="res://OrchestratorScripts/knife.torch" id="1_syuqf"]
 [ext_resource type="Texture2D" uid="uid://45b6vtuikyip" path="res://Sprites/knifesprite.png" id="1_ufhdc"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2rwp6"]
+radius = 39.81786
+height = 466.19022
 
 [node name="Knife" type="CharacterBody2D" unique_id=680325788]
 script = ExtResource("1_syuqf")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2053649566]
+position = Vector2(8, 8)
+rotation = 2.1188297
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1481086231]
+position = Vector2(4.168087, 6.8284035)
+rotation = 0.9546951
+shape = SubResource("CapsuleShape2D_2rwp6")
 
 [node name="Knifesprite" type="Sprite2D" parent="." unique_id=1341347510]
 position = Vector2(8, 8)
@@ -15,3 +28,18 @@ texture = ExtResource("1_ufhdc")
 position = Vector2(-10.650002, -210.79999)
 scale = Vector2(2.4791665, 4.8749995)
 polygon = PackedVector2Array(0, 0, -5.384874, 56.369232, -11.838655, 56.369232, -15.065546, 21.907692, -11.838655, 3.8564072, -2.1579828, -10.912823)
+
+[node name="Label" type="Label" parent="." unique_id=2141739441]
+visible = false
+offset_left = 47.999996
+offset_top = -175.99998
+offset_right = 194.0
+offset_bottom = -133.99998
+rotation = 1.4892083
+theme_override_font_sizes/font_size = 30
+text = "K to Equip"
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]
