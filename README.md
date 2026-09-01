@@ -1,31 +1,26 @@
-# Chef Chronos
+Chef Chronos is a time-management cooking game built in Godot where you play as a chef trying to make fried chicken under a tight timer.
 
-## About The Game
+Here is what's currently in the game:
 
-Chef Chronos is a time-management cooking game built in Godot where you take on the role of a chef preparing delicious fried chicken under pressure. The game features:
+Cooking stations: You prep the chicken breast by cutting and seasoning it through a knife minigame, manage the heat while frying, and handle ingredient refills and spice shaking.
 
-- **Multiple Cooking Stations**: Work through different stages of chicken preparation including:
-  - Chicken breast preparation (cutting and seasoning)
-  - Knife minigame mechanics
-  - Frying section with heat management
-  - Ingredient filling and spice shaking challenges
+Quick time events: Timed button presses to get your cooking actions right.
 
-- **Quick Time Events (QTE)**: Test your reflexes with timed button press challenges to perform cooking actions correctly
+Countdown timers: You have to finish each stage before the clock runs out.
 
-- **Countdown Mechanics**: Race against the clock to complete each cooking stage before time runs out
+Menus: Working main menu and pause system.
 
-- **Main Menu & Pause System**: Navigate through menus and pause/resume your cooking progress
+Project Status: Unfinished
 
-## Status: Incomplete
+Just a heads up, this project isn't complete. It's a work in progress showing off the core mechanics and scenes I was building. The main gameplay loop works partially, but a lot of features and general polish are still missing.
 
-⚠️ **Note**: This project was not completed. It represents work-in-progress game development with various game mechanics and scenes in development. The core gameplay loop is partially implemented, but many features and polish work remain unfinished.
+Built With:
 
-## Built With
+Godot Engine
 
-- **Godot Engine**: The game is built using the Godot game engine
-- **GDScript**: Game logic and mechanics are implemented in GDScript
-- **Godot Orchestrator**: Visual scripting addon used for complex game logic flows
+GDScript
 
-## License
+Godot Orchestrator (visual scripting addon for game logic)
 
-See LICENSE for more information.
+
+Git clone this repo for and place it as the main director in the godot editor. All extensions are still installed so orchestor will be working
