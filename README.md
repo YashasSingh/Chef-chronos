@@ -1,50 +1,51 @@
 # Chef Chronos
 
-Chef Chronos is a time-management cooking game prototype built in Godot. Players cut and prepare chicken, add marinade and dredge ingredients, cook through timed frying prompts, and try to earn the highest overall result.
 
-> This repository is a WIP. Core gameplay scenes exist, but visual polish, transition consistency, and final balancing are still being developed.
+Chef Chronos is a godot game based around making fried chicken as fast as possible. Players prep chicken, make the marinade by adding multiple ingredients together, dredge the chicken and fry to perfection. This takes heavy inspiration from games like Detroit Become Human and Until dawn.
+
+> This game is not finished. Core gameplay has been made, but there's no polish. To be quite frank, I don't intend to finish this game. It was very frustrating to make, especially since I started out using godot orchestrator, but as time passed this visual coding proved to be unreliable long term development.
+
 
 ## Gameplay
 
-- **Knife and cutting:** Equip the knife with `K`, move it with the mouse, and complete a timed butterfly cut.
-- **Precision cuts:** Place two cuts across both chicken layers and drag all six pieces into the bowl.
-- **Marination:** Complete timed QTE prompts to add buttermilk, hot sauce, salt, and pepper.
-- **Mixing:** Alternate `Q` and `E` to fill the mixing bar and coat the chicken.
-- **Dredging:** Add flour, cornstarch, baking powder, paprika, garlic powder, onion powder, salt, and pepper.
+- **Knife and cutting:** Equip the with the button "K" or "x" on controller Drag the knife around using the mouse and make precise precise cuts. 
+
+- **Precision cuts:** Make a slow but steady butterfly cut into the chicken to bisect it and cut into six equal parts
+- **Marination:** Complete Quicktime event prompts similar to Detroit Become Human for high scores and quicker time frames
+- **Mixing:** Switch between `Q` and `E` to fill the mixing bowl and coat the chicken.
+- **Dredging:** Add flour, cornstarch, baking powder, paprika, garlic powder, onion powder, salt, and pepper Into a separate bowl.
 - **Frying:** Flip and remove the chicken using timed button prompts.
-- **Scoring:** Cutting, marination, dredging, frying, and remaining time contribute to a 1–3 star result.
+- **Scoring:** Cutting, marination, dredging, frying, and remaining time contribute to a 1–3 star result. Perfect Quicktimes decrease total time spent on each section.
 
 ## Controls
 
-| Action | Control |
-|---|---|
-| Equip or unequip knife | `K` |
-| Move equipped knife | Mouse |
-| Left QTE | `Q` |
-| Right QTE | `E` |
-| Alternate mixing | `Q` and `E` |
-| Drag chicken pieces | Hold left mouse button |
-| Pause | `Esc` |
+K - Equip knife
+mouse - Move items
+Q- Left qte
+E - Right QTE
+Mash Q and E - Mix ingredients
+Escape - Pause 
 
-Some actions also have configured controller bindings.
+Some actions also have configured controller bindings. Not flashed out though
 
 ## Built With
 
 - Godot 4.7
 - GDScript
 - Godot Orchestrator
-- Windows exports
+
 
 ## Getting Started
 
 ### Requirements
 
 - [Godot 4.7](https://godotengine.org/download/) or a compatible Godot 4 editor
-- Windows for the included exported build and extension binaries
+
+- Windows OS or recompile on other operating systems
 
 ### Run From Source
 
-1. Clone the repository:
+1. Clone the repo:
 
    ```bash
    git clone <your-repository-url>
@@ -52,16 +53,13 @@ Some actions also have configured controller bindings.
    ```
 
 2. Open the repository folder in Godot and import `project.godot`.
-3. Press **F5** to run the project.
-4. Press **F6** to run the currently open scene for focused testing.
+3. Click Run button
 
 ### Run the Exported Build
 
-The repository includes a Windows build:
+this repository has a release page with the latest executable
 
 - `ChefChronos.exe` — standard executable
-- `ChefChronos.console.exe` — executable with console output
-- `ChefChronos.pck` — exported game data
 
 Run `ChefChronos.exe` on Windows to play the exported build.
 
@@ -77,15 +75,20 @@ Implemented or substantially implemented:
 - Marination, dredging, mixing, and ingredient stages
 - Frying, plate placement, and results popup
 - Checkpoint and stage score storage
+- Small sound effects
+
 
 Still being improved:
-
+- Save unloading and loading
 - Scene transitions and overall progression polish
 - Timing balance and difficulty tuning
-- Art consistency and animation polish
-- Controller support
+- actual art rather than PNG's 
+- Better Controller support
 - Additional sound effects and feedback
-- Final screenshots and demo media
+- Different foods 
+- different gameplay styles 
+- ideas were located in the currentplan.MD file 
+
 
 
 
@@ -93,9 +96,6 @@ Still being improved:
 
 AI tools assisted with script debugging, gameplay implementation, this is visible on all lapses recorded, which is visible within the journal. No agentic help was used
 
-## License
-
-See [LICENSE](LICENSE) for license terms.
 
 
 
